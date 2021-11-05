@@ -1,0 +1,3 @@
+![Welcome Screen](https://i.imgur.com/QMYVrOf.png)
+
+When launching PathPlanner for the first time, you will be presented with the above welcome screen. Click on the "Open WPILib Project" button to choose a robot code project to open in PathPlanner. The folder you chose must be a valid WPILib Java or C++ project. However, you can work around this requirement by selecting any folder with a "build.gradle" file inside of it. This will allow you to save paths in any folder you want, but PathPlanner is intended to be used on a real project.
