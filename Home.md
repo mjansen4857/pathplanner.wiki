@@ -5,7 +5,7 @@ PathPlanner is a motion profile generator for FRC robots created by team 3015. E
 - Opening a Project
 - Controls & Shortcuts
 - Project Menu
-- Working with Paths
+- [Working with Paths](https://github.com/mjansen4857/pathplanner/wiki/Working-with-Paths)
 - Holonomic Mode
 - Path Generation
 
