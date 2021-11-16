@@ -11,5 +11,5 @@ PathPlanner is a motion profile generator for FRC robots created by team 3015. E
 
 # PathPlannerLib
 - [Installing](https://github.com/mjansen4857/pathplanner/wiki/PathPlannerLib:-Installing)
-- Java Usage
-- C++ Usage
+- [Java Usage](https://github.com/mjansen4857/pathplanner/wiki/PathPlannerLib:-Java-Usage)
+- [C++ Usage](https://github.com/mjansen4857/pathplanner/wiki/PathPlannerLib:-Cpp-Usage)
