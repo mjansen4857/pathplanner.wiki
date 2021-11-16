@@ -5,7 +5,7 @@ The Java version of PathPlannerLib is designed as an extension of the WPILib tra
 ## Load Path as WPILib Trajectory
 ```Java
 // Since a PathPlannerTrajectory extends the WPILib Trajectory, it can be referenced as one
-// This will load the file "Test Path.path" and generate it with a max velocity of 8 m/s and a max acceleration of 5 m/s^2
+// This will load the file "Example Path.path" and generate it with a max velocity of 8 m/s and a max acceleration of 5 m/s^2
 
 Trajectory examplePath = PathPlanner.loadPath("Example Path", 8, 5);
 
@@ -21,7 +21,7 @@ System.out.println(exampleState.velocityMetersPerSecond);
 
 ## Load Path as PathPlanner Trajectory and Access Holonomic Info
 ```Java
-// This will load the file "Test Path.path" and generate it with a max velocity of 8 m/s and a max acceleration of 5 m/s^2
+// This will load the file "Example Path.path" and generate it with a max velocity of 8 m/s and a max acceleration of 5 m/s^2
 PathPlannerTrajectory examplePath = PathPlanner.loadPath("Example Path", 8, 5);
 
 // Sample the state of the path at 1.2 seconds
