@@ -14,6 +14,9 @@ Trajectory examplePath = PathPlanner.loadPath("Example Path", 8, 5);
 
 // Sample the state of the path at 1.2 seconds
 Trajectory.State exampleState = examplePath.sample(1.2);
+
+// Print the velocity at the sampled time
+System.out.println(exampleState.velocityMetersPerSecond);
 ```
 
 ## Load Path as PathPlanner Trajectory and Access Holonomic Info
@@ -42,8 +45,8 @@ Load a path file from storage
 
  * **Parameters:**
    * `name` — The name of the path to load
-   * `maxVel` — Max velocity of the path
-   * `maxAccel` — Max velocity of the path
+   * `maxVel` — Max velocity of the path (m/s)
+   * `maxAccel` — Max acceleration of the path (m/s^2) 
    * `reversed` — Should the robot follow the path reversed
  * **Returns:** The generated path
 
@@ -55,13 +58,65 @@ Load a path from storage
 
  * **Parameters:**
    * `name` — The name of the path to load
-   * `maxVel` — Max velocity of the path
-   * `maxAccel` — Max velocity of the path
+   * `maxVel` — Max velocity of the path (m/s)
+   * `maxAccel` — Max acceleration of the path (m/s^2)
  * **Returns:** The generated path
 
 ---
 
 ## PathPlannerTrajectory
 
+**`public State sample(double time)`**
+
+Sample the path at a point in time
+
+ * **Parameters:**
+   * `time` — The time to sample
+ * **Returns:** The state at the given point in time
+
+---
+
+**`public PathPlannerState getInitialState()`**
+
+Get the initial state of the path
+
+ * **Returns:** The first state in the path
+
+---
+
+**`public PathPlannerState getEndState()`**
+
+Get the end state of the path
+
+ * **Returns:** The last state in the path
+
+---
+
+**`public PathPlannerState getState(int i)`**
+
+Get a state in the path based on its index.  
+In most cases, using sample() is a better method.
+
+ * **Parameters:**
+   * `i` — The index of the state to retrieve
+ * **Returns:** The state at the given index
+
+---
 
 ## PathPlannerState
+
+**Data inherited from WPILib Trajectory.State:**
+
+ * `timeSeconds` **double** — The time elapsed since the beginning of the path
+ * `velocityMetersPerSecond` **double** — The speed at this point in the path
+ * `accelerationMetersPerSecondSq` **double** — The acceleration at this point in the path
+ * `poseMeters` **Pose2d** — The pose at this point in the path
+ * `curvatureRadPerMeter` ** — The curvature at this point in the path
+
+**Data specific to PathPlannerState:**  
+WPILib states returned from the sample() method must be cast to PathPlannerState to access this data
+
+ * `positionMeters` **double** — The distance traveled at this point in the path. Forward robot motion will add to this value and reversed motion will subtract from it. Think of this as what the robot's encoder position would be.
+ * `angularVelocity` **Rotation2d** — The angular velocity at this point in the path. (Rate of change of robot heading)
+ * `angularAcceleration` **Rotation2d** — The angular acceleration at this point in the path. (Rate of change of angular velocity)
+ * `holonomicRotation` **Rotation2d** — The rotation of the robot if using holonomic mode. The rotation value of the `poseMeters` field will remain the direction of travel.
