@@ -111,7 +111,7 @@ In most cases, using sample() is a better method.
  * `velocityMetersPerSecond` **double** — The speed at this point in the path
  * `accelerationMetersPerSecondSq` **double** — The acceleration at this point in the path
  * `poseMeters` **Pose2d** — The pose at this point in the path
- * `curvatureRadPerMeter` ** — The curvature at this point in the path
+ * `curvatureRadPerMeter` **double** — The curvature at this point in the path
 
 **Data specific to PathPlannerState:**  
 WPILib states returned from the sample() method must be cast to PathPlannerState to access this data
