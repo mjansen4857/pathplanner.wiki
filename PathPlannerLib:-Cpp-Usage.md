@@ -5,7 +5,6 @@ While the Java version of PathPlannerLib can function as a drop-in replacement o
 ## Load a Path
 ```C++
 #include <pathplanner/lib/PathPlanner.h>
-#include <pathplanner/lib/PathPlannerTrajectory.h>
 
 using namespace pathplanner;
 
