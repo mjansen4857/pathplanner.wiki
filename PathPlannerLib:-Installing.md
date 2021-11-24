@@ -4,7 +4,7 @@ PathPlannerLib can be added to your robot code project using the "Install New Li
 
 Follow the [WPILib Docs](https://docs.wpilib.org/en/stable/docs/software/vscode-overview/3rd-party-libraries.html) to install third party libraries.
 
-## Usage:
+## Usage
 * [Java Usage](https://github.com/mjansen4857/pathplanner/wiki/PathPlannerLib:-Java-Usage)
 * [C++ Usage](https://github.com/mjansen4857/pathplanner/wiki/PathPlannerLib:-Cpp-Usage)
 
