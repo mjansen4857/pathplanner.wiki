@@ -10,7 +10,24 @@ Follow the [WPILib Docs](https://docs.wpilib.org/en/stable/docs/software/vscode-
 * [Java Usage](https://github.com/mjansen4857/pathplanner/wiki/PathPlannerLib:-Java-Usage)
 * [C++ Usage](https://github.com/mjansen4857/pathplanner/wiki/PathPlannerLib:-Cpp-Usage)
 
-# LabVIEW/Python Teams
-PathPlannerLib is currently only supported for Java or C++. A simplified generator should be added to PathPlanner to generate csv files for use in other languages before the start of the 2022 season.
+# LabVIEW Teams
 
-If you are experienced in LabVIEW or Python and would like to create a PathPlannerLib port for your language, reach out and I will be glad to help you with anything you need and link to the library here.
+PathPlannerLib is provided for installation as a NI Package (NIPKG) file.  Follow these steps to download and install:
+
+1. Download the PathPlanner package and pre-requisite packages.  PathPlanner depends on the LabVIEW trajectory library.  The install packages for both of these can be found here: 
+https://github.com/jsimpso81/FRC_LV_TrajLib/releases/latest  
+Download the packages required for the version of LabVIEW being used.  The LabVIEW 2020 packages have 2020 embedded within their file name.  The other packages are for LabVIEW 2019.  FRC 202 is using LabVIEW 2020.
+
+![packages](https://i.imgur.com/xyzJ2VJ.png)
+
+2. Install the prerequisite Trajectory Library.  After downloading, double click on the NIPKG file to start the installation.  The NI Certificates package is not required.  That checkbox can be un-checked.  Otherwise selecting the defaults will work.
+
+3. Install the PathPlanner library.  Double click on the NIPKG file to start the installation.  The NI Certificates package is not required.  That checkbox can be un-checked.  Otherwise selecting the defaults will work.
+
+4. Close and re-open LabVIEW.  This will load the new Third Pary Library menus.
+
+## Usage
+* [LabVIEW Usage](https://github.com/mjansen4857/pathplanner/wiki/PathPlannerLib:-LabVIEW-Usage)
+
+# Python Teams
+PathPlannerLib is currently only supported for Java, C++ and LabVIEW. If enough interest is shown in a python version I may create one, but I currently have no plans to.
