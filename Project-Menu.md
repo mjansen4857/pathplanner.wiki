@@ -7,3 +7,5 @@
     * **Robot Width:** Width of the robot in meters from bumper to bumper. Only used for visualization.
     * **Robot Length:** Length of the robot in meters from bumper to bumper. Only used for visualization.
     * **Holonomic Mode:** Enable or disable holonomic mode.
+    * **Generate WPILib JSON:** Enable or disable the generation of Pathweaver JSON files.
+    * **Generate CSV:** Enable or disable the generation of CSV files.
