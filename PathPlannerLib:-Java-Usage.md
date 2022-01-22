@@ -32,6 +32,26 @@ PathPlannerState exampleState = (PathPlannerState) examplePath.sample(1.2);
 System.out.println(exampleState.holonomicRotation.getDegrees());
 ```
 
+## Create a PPSwerveControllerCommand with a PathPlannerTrajectory
+```Java
+// This will load the file "Example Path.path" and generate it with a max velocity of 8 m/s and a max acceleration of 5 m/s^2
+PathPlannerTrajectory examplePath = PathPlanner.loadPath("Example Path", 8, 5);
+
+// Create a PPSwerveControllerCommand. This is almost identical to WPILib's SwerveControllerCommand, but it uses the holonomic rotation
+// from the PathPlannerTrajectory to control the robot's rotation.
+// See the WPILib SwerveControllerCommand for more info on what you need to pass to the command
+PPSwerveControllerCommand command = new PPSwerveControllerCommand(
+    examplePath,
+    poseSupplier,
+    kinematics,
+    xController,
+    yController,
+    thetaController,
+    outputModuleStates,
+    requirements
+);
+```
+
 # Documentation
 
 ## PathPlanner
@@ -120,3 +140,20 @@ WPILib states returned from the sample() method must be cast to PathPlannerState
  * `angularVelocity` **Rotation2d** — The angular velocity at this point in the path. (Rate of change of robot heading)
  * `angularAcceleration` **Rotation2d** — The angular acceleration at this point in the path. (Rate of change of angular velocity)
  * `holonomicRotation` **Rotation2d** — The rotation of the robot if using holonomic mode. The rotation value of the `poseMeters` field will remain the direction of travel.
+
+---
+
+## PPSwerveControllerCommand
+
+Command for following a PathPlannerTrajectory. This is a slightly modified version of
+WPILib's SwerveControllerCommand, so the WPILib's documentation for more info.
+
+ * **Parameters:**
+   * `trajectory` — The trajectory to follow.
+   * `pose` — A function that supplies the robot pose - use one of the odometry classes to provide this.
+   * `kinematics` — The kinematics for the robot drivetrain.
+   * `xController` — The Trajectory Tracker PID controller for the robot's x position.
+   * `yController` — The Trajectory Tracker PID controller for the robot's y position.
+   * `thetaController` — The Trajectory Tracker PID controller for angle for the robot.
+   * `outputModuleStates` — The raw output module states from the position controllers.
+   * `requirements` — The subsystems to require.
