@@ -17,7 +17,7 @@ PathPlannerTrajectory::PathPlannerState exampleState = examplePath.sample(1.2_s)
 
 # Documentation
 
-## PathPlanner
+# PathPlanner
 This class contains methods for easily loading and generating path files from the RoboRIO storage.
 
 ---
@@ -47,7 +47,7 @@ Load a path from storage
 
 ---
 
-## PathPlannerTrajectory
+# PathPlannerTrajectory
 
 **`public PathPlannerState sample(units::second_t time)`**
 
@@ -110,7 +110,15 @@ Get the total runtime of the path
 
 ---
 
-## PathPlannerState
+**`public frc::Trajectory asWPILibTrajectory()`**
+
+Convert this PathPlanner trajectory to a WPILib trajectory that can be used with WPILib path followers
+
+ * **Returns:** The PathPlanner trajectory as a WPILib trajectory
+
+---
+
+# PathPlannerState
 
  * `time` **units::second_t** — The time elapsed since the beginning of the path
 * `position` **units::meter_t** — The distance traveled at this point in the path. Forward robot motion will add to this value and reversed motion will subtract from it. Think of this as what the robot's encoder position would be.
