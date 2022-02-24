@@ -54,7 +54,7 @@ PPSwerveControllerCommand command = new PPSwerveControllerCommand(
 
 # Documentation
 
-## PathPlanner
+# PathPlanner
 This class contains methods for easily loading and generating path files from the RoboRIO storage.
 
 ---
@@ -84,7 +84,7 @@ Load a path from storage
 
 ---
 
-## PathPlannerTrajectory
+# PathPlannerTrajectory
 
 **`public State sample(double time)`**
 
@@ -123,7 +123,7 @@ In most cases, using sample() is a better method.
 
 ---
 
-## PathPlannerState
+# PathPlannerState
 
 **Data inherited from WPILib Trajectory.State:**
 
@@ -143,10 +143,10 @@ WPILib states returned from the sample() method must be cast to PathPlannerState
 
 ---
 
-## PPSwerveControllerCommand
+# PPSwerveControllerCommand
 
-Command for following a PathPlannerTrajectory. This is a slightly modified version of
-WPILib's SwerveControllerCommand, so the WPILib's documentation for more info.
+Command for following a PathPlannerTrajectory with a swerve drivetrain. This is a slightly modified version of
+WPILib's SwerveControllerCommand, so check WPILib's documentation for more info.
 
  * **Parameters:**
    * `trajectory` — The trajectory to follow.
@@ -156,4 +156,22 @@ WPILib's SwerveControllerCommand, so the WPILib's documentation for more info.
    * `yController` — The Trajectory Tracker PID controller for the robot's y position.
    * `thetaController` — The Trajectory Tracker PID controller for angle for the robot.
    * `outputModuleStates` — The raw output module states from the position controllers.
+   * `requirements` — The subsystems to require.
+
+---
+
+# PPMecanumControllerCommand
+
+Command for following a PathPlannerTrajectory with a mecanum drivetrain. This is a slightly modified version of
+WPILib's MecanumControllerCommand, so check WPILib's documentation for more info.
+
+ * **Parameters:**
+   * `trajectory` — The trajectory to follow.
+   * `pose` — A function that supplies the robot pose - use one of the odometry classes to provide this.
+   * `kinematics` — The kinematics for the robot drivetrain.
+   * `xController` — The Trajectory Tracker PID controller for the robot's x position.
+   * `yController` — The Trajectory Tracker PID controller for the robot's y position.
+   * `thetaController` — The Trajectory Tracker PID controller for angle for the robot.
+   * `maxWheelVelocityMetersPerSecond` - The maximum velocity of a drivetrain wheel.
+   * `outputWheelSpeeds` — A MecanumDriveWheelSpeeds object containing the output wheel speeds.
    * `requirements` — The subsystems to require.
