@@ -30,4 +30,4 @@ Download the packages required for the version of LabVIEW being used.  The LabVI
 * [LabVIEW Usage](https://github.com/mjansen4857/pathplanner/wiki/PathPlannerLib:-LabVIEW-Usage)
 
 # Python Teams
-PathPlannerLib is currently only supported for Java, C++ and LabVIEW. If enough interest is shown in a python version I may create one, but I currently have no plans to.
+Installation instructions available in the [RobotPy Docs](https://robotpy.readthedocs.io/en/stable/install/pathplannerlib.html)
