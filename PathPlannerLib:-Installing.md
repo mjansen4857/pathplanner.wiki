@@ -31,3 +31,6 @@ Download the packages required for the version of LabVIEW being used.  The LabVI
 
 # Python Teams
 Installation instructions available in the [RobotPy Docs](https://robotpy.readthedocs.io/en/stable/install/pathplannerlib.html)
+
+## Usage
+https://robotpy.readthedocs.io/projects/pathplannerlib/en/stable/pathplannerlib/PathPlanner.html
