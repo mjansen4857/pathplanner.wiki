@@ -66,7 +66,20 @@ The "Measure" editor mode is used to measure the distance between any two points
 
 # Graph
 ![image](https://user-images.githubusercontent.com/9343077/197353822-5d58d171-706d-4990-961d-870d3e9eaedc.png)
+The "Graph" editor mode will display a graph of the current path for visualization purposes. The graph can display velocity, acceleration, heading/holonomic rotation, angular velocity, and curvature.
 
+## Graph Settings Card
+
+<img align="right" width="400" src="https://user-images.githubusercontent.com/9343077/197366142-de6651c7-f75c-4020-b3ad-ce0950c49e09.png" />
+
+* **Switch Display Button:** Switch the graph display between a sampled path and the full path. The sampled path consists of states every 0.02 seconds apart. This is what the path being followed in robot code will typically look like. The full path will show all states in the original path, so it will be slightly more detailed.
+* **Minimize Button:** Minimize or unminimize the graph settings card.
+* **Velocity:** Toggle display of the velocity line.
+* **Acceleration:** Toggle display of the acceleration line.
+* **Heading/Rotation:** Toggle display of the heading/rotation line.
+* **Angular Vel:** Toggle display of the angular velocity line.
+* **Curvature:** Toggle display of the curvature line.
 
 # Path Following
 ![image](https://user-images.githubusercontent.com/9343077/197353955-8bdaa8c0-671a-4f39-8092-b64e43c057aa.png)
+The "Path Following" editor mode is only available when connected to a PathPlannerLib server. This editor mode will display the path and target pose in gray, and the actual robot pose in white while the robot is following a path. This can be used to judge your path following accuracy.
