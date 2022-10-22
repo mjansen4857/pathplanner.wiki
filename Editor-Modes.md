@@ -9,13 +9,64 @@ PathPlanner has various editor modes that can be selected with the toolbar at th
 * Path Following (Only available when connected to a PathPlannerLib server)
 
 # Edit Path
+![image](https://user-images.githubusercontent.com/9343077/197353543-33b85709-b5a5-4637-9c0c-343da660e15a.png)
+The "Edit Path" mode is used for editing the position, rotation, and configuration of each waypoint in the path.
+
+Paths consist of two types of points: anchor and control points. Anchor points are points that *anchor* the path. They are points that the path will pass directly through. Control points are points that are attached to each anchor point. Control points can be used to fine-tune the curve of a path by "pulling" the path towards it.
+
+Anchor points, as well as their corresponding control points, can be added by double-clicking anywhere on the field. Any point on the path can be moved by dragging it around. A waypoint can be selected by clicking on its anchor point or control points. This will bring up a waypoint configuration card. If a waypoint is selected when you add a new waypoint, it will be inserted in the path after the selected waypoint. If no waypoint is selected, it will be added to the end of the path.
+
+## Waypoint Configuration Card
+
+<img align="right" width="400" src="https://user-images.githubusercontent.com/9343077/197354850-e2cfd656-61ce-44f9-ab55-9d57d382633e.png" />
+The Waypoint Configuration Card is used to manually enter waypoint position/rotation values, as well as other waypoint configuration options. This card can be dragged anywhere within the editor.
+
+* **Lock Button:** If enabled, this will lock a waypoint to prevent it from having its position or rotation changed by clicking and dragging.
+* **Delete Button:** Removes this waypoint from the path
+* **X Position:** X Position of the waypoint on the field in meters. Simple math expressions can be evaluated by this field: addition `+`, subtraction `-`, multiplication `*`, and division `/`.
+* **Y Position:** Y Position of the waypoint on the field in meters. Simple math expressions can be evaluated by this field: addition `+`, subtraction `-`, multiplication `*`, and division `/`.
+* **Heading:** Heading of the waypoint on the field in degrees. In holonomic mode, this does not represent the rotation of the robot, but the direction of travel. Simple math expressions can be evaluated by this field: addition `+`, subtraction `-`, multiplication `*`, and division `/`.
+* **Vel Override:** Velocity override of the waypoint in meters/second. This can be used to force the robot to slow down at a certain waypoint, or to start/end a path with a non-zero velocity. This is unavailable if the waypoint is a reversal or stop point. Simple math expressions can be evaluated by this field: addition `+`, subtraction `-`, multiplication `*`, and division `/`.
+* **Holonomic Rotation:** Rotation of a holonomic robot in degrees at this point in the path. Only available in holonomic mode. Simple math expressions can be evaluated by this field: addition `+`, subtraction `-`, multiplication `*`, and division `/`.
+* **Reversal:** If enabled, this waypoint will become a reversal. This will cause the robot to come to a stop at this point and reverse away from it.
+* **Stop Point:** If enabled, this waypoint will become a stop point. Paths with stop points can be loaded in robot code as a "Path Group", or a list of paths, separated by the stop points.
 
 # Preview
+![image](https://user-images.githubusercontent.com/9343077/197353580-f50770e9-a132-41b6-bfba-b69e8b403030.png)
+The "Preview" editor mode will show a real-time preview of the current path. This only gives an idea of what the path will look like when run by a robot, as it has no error.
+
+## Generator Settings Card
+
+<img align="right" width="350" src="https://user-images.githubusercontent.com/9343077/197355653-4ac462a5-3127-4c03-b59f-ef23e478b00a.png" />
+The Generator Settings Card is used to change the max velocity and acceleration of the path. This card can be dragged anywhere within the editor.
+
+* **Max Velocity:** Max velocity of the path in meters/second.
+* **Max Acceleration:** Max acceleration of the path in meters/second^2
+* **Reversed:** If enabled, the robot will follow the path reversed, or driving backwards. This setting is unavailable in holonomic mode.
 
 # Edit Markers
+![image](https://user-images.githubusercontent.com/9343077/197353729-6c6722b7-ab7d-4492-92e6-a31351318037.png)
+
+The "Edit Markers" editor mode is used to add/edit event markers along the path. These markers can be used to trigger other code upon reaching them while following the path.
+
+## Marker Card:
+
+<img align="right" width="250" src="https://user-images.githubusercontent.com/9343077/197356567-8441a576-43b7-4c9a-907e-3716c896e85b.png" />
+<img align="right" width="300" src="https://user-images.githubusercontent.com/9343077/197356595-2abe9d10-c361-4613-9405-c29b2a1a0d62.png" />
+The Marker Card is used to either add a new marker to the path or edit the selected marker. Markers can be selected by clicking on them, and unselected by clicking on the field.
+
+* **Delete Button:** Delete the selected marker. Only shown if a marker is selected.
+* **Marker Name:** Name of the marker.
+* **Position:** Position of the marker. Represented as a "percentage" along the path. For example, a marker halfway between the first two waypoints will have a position of `0.5`. A marker 25% of the way between the second and third waypoint will have a position of `1.25`. The position can also be changed with the slider next to the text box.
+* **Add Marker Button:** Adds a marker to the path with the given name and position. Only available if no marker is selected.
 
 # Measure
+![image](https://user-images.githubusercontent.com/9343077/197353778-5d20a9e0-5789-4aac-8a2a-1569a0bfa9c0.png)
+The "Measure" editor mode is used to measure the distance between any two points on the field. Click and drag on the field to create a ruler. The length of the ruler will be displayed within the editor.
 
 # Graph
+![image](https://user-images.githubusercontent.com/9343077/197353822-5d58d171-706d-4990-961d-870d3e9eaedc.png)
+
 
 # Path Following
+![image](https://user-images.githubusercontent.com/9343077/197353955-8bdaa8c0-671a-4f39-8092-b64e43c057aa.png)
