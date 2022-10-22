@@ -49,7 +49,7 @@ The Generator Settings Card is used to change the max velocity and acceleration 
 
 The "Edit Markers" editor mode is used to add/edit event markers along the path. These markers can be used to trigger other code upon reaching them while following the path.
 
-## Marker Card:
+## Marker Card
 
 <img align="right" width="250" src="https://user-images.githubusercontent.com/9343077/197356567-8441a576-43b7-4c9a-907e-3716c896e85b.png" />
 <img align="right" width="300" src="https://user-images.githubusercontent.com/9343077/197356595-2abe9d10-c361-4613-9405-c29b2a1a0d62.png" />
