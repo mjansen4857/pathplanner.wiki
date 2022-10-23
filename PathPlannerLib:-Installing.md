@@ -10,7 +10,7 @@ Follow the [WPILib Docs](https://docs.wpilib.org/en/stable/docs/software/vscode-
 * [Java Usage](https://github.com/mjansen4857/pathplanner/wiki/PathPlannerLib:-Java-Usage)
 * [C++ Usage](https://github.com/mjansen4857/pathplanner/wiki/PathPlannerLib:-Cpp-Usage)
 
-# LabVIEW Teams
+# LabVIEW Teams (Unofficial Support)
 
 PathPlannerLib is provided for installation as a NI Package (NIPKG) file.  Follow these steps to download and install:
 
@@ -29,7 +29,7 @@ Download the packages required for the version of LabVIEW being used.  The LabVI
 ## Usage
 * [LabVIEW Usage](https://github.com/mjansen4857/pathplanner/wiki/PathPlannerLib:-LabVIEW-Usage)
 
-# Python Teams
+# Python Teams (Unofficial Support)
 Installation instructions available in the [RobotPy Docs](https://robotpy.readthedocs.io/en/stable/install/pathplannerlib.html)
 
 ## Usage
