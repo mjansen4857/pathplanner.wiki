@@ -1,4 +1,4 @@
-# LabVIEW Usage
+# LabVIEW Usage (Unofficial Support)
 
 The LabVIEW version of PathPlannerLib can function as a drop-in replacement of the standard LabVIEW trajectory, or it can be used to create a standard LabVIEW trajectory.  The LabVIEW library is designed with identical calls so that the documentation is interchangable.
 
