@@ -16,6 +16,8 @@ Paths consist of two types of points: anchor and control points. Anchor points a
 
 Anchor points, as well as their corresponding control points, can be added by double-clicking anywhere on the field. Any point on the path can be moved by dragging it around. A waypoint can be selected by clicking on its anchor point or control points. This will bring up a waypoint configuration card. If a waypoint is selected when you add a new waypoint, it will be inserted in the path after the selected waypoint. If no waypoint is selected, it will be added to the end of the path.
 
+The selected waypoint will be drawn with an orange outline. Stop points will be drawn with a purple outline.
+
 ## Waypoint Configuration Card
 
 <img align="right" width="400" src="https://user-images.githubusercontent.com/9343077/197354850-e2cfd656-61ce-44f9-ab55-9d57d382633e.png" />
