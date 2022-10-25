@@ -3,7 +3,7 @@
 # Using the PPLib server
 All you need to do to enable the PPLib server in robot code is call this method (for example in the `robotInit` method):
 ```Java
-PathPlannerServer.startServer(5810); // 5810 = port number. adjust this according to your needs
+PathPlannerServer.startServer(5811); // 5811 = port number. adjust this according to your needs
 ```
 
 If using PathPlannerLib path following commands, path following information will automatically be sent over the server. If you are using custom path following, you can use the `PathPlannerServer.sendActivePath` and `PathPlannerServer.sendPathFollowingData` methods.
