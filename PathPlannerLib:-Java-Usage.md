@@ -149,6 +149,7 @@ public Command followTrajectoryCommand(PathPlannerTrajectory traj, boolean isFir
             new RamseteController(),
             new SimpleMotorFeedforward(KS, KV, KA),
             this.kinematics, // DifferentialDriveKinematics
+            this::getWheelSpeeds, // DifferentialDriveWheelSpeeds supplier
             new PIDController(0, 0, 0), // Left controller. Tune these values for your robot. Leaving them 0 will only use feedforwards.
             new PIDController(0, 0, 0), // Right controller (usually the same values as left controller)
             this::outputVolts, // Voltage biconsumer
