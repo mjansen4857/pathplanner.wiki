@@ -32,6 +32,32 @@ ArrayList<PathPlannerTrajectory> pathGroup2 = PathPlanner.loadPathGroup(
     new PathConstraints(3, 3));
 ```
 
+## On-the-fly Generation
+This example uses the `generatePath` method to generate paths that have not been planned in advance with a .path file
+```Java
+// Simple path without holonomic rotation. Stationary start/end. Max velocity of 4 m/s and max accel of 3 m/s^2
+PathPlannerTrajectory traj1 = PathPlanner.generatePath(
+    new PathConstraints(4, 3), 
+    new PathPoint(new Translation2d(1.0, 1.0), Rotation2d.fromDegrees(0)), // position, heading
+    new PathPoint(new Translation2d(3.0, 3.0), Rotation2d.fromDegrees(45)) // position, heading
+);
+
+// Simple path with holonomic rotation. Stationary start/end. Max velocity of 4 m/s and max accel of 3 m/s^2
+PathPlannerTrajectory traj2 = PathPlanner.generatePath(
+    new PathConstraints(4, 3), 
+    new PathPoint(new Translation2d(1.0, 1.0), Rotation2d.fromDegrees(0), Rotation2d.fromDegrees(0)), // position, heading(direction of travel), holonomic rotation
+    new PathPoint(new Translation2d(3.0, 3.0), Rotation2d.fromDegrees(45), Rotation2d.fromDegrees(-90) // position, heading(direction of travel), holonomic rotation
+);
+
+// More complex path with holonomic rotation. Non-zero starting velocity of 2 m/s. Max velocity of 4 m/s and max accel of 3 m/s^2
+PathPlannerTrajectory traj3 = PathPlanner.generatePath(
+    new PathConstraints(4, 3), 
+    new PathPoint(new Translation2d(1.0, 1.0), Rotation2d.fromDegrees(0), Rotation2d.fromDegrees(0), 2), // position, heading(direction of travel), holonomic rotation, velocity override
+    new PathPoint(new Translation2d(3.0, 3.0), Rotation2d.fromDegrees(45), Rotation2d.fromDegrees(-90), // position, heading(direction of travel), holonomic rotation
+    new PathPoint(new Translation2d(5.0, 3.0), Rotation2d.fromDegrees(0), Rotation2d.fromDegrees(-30) // position, heading(direction of travel), holonomic rotation
+);
+```
+
 ## PPSwerveControllerCommand
 This example shows a drivetrain subsystem method that will create command to follow a path and reset odometry if it is the first auto path. This method will also make use of event markers to trigger other commands while following.
 ```Java
