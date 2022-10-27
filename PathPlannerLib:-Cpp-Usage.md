@@ -28,3 +28,37 @@ std::vector<PathPlannerTrajectory> examplePathGroup1 = PathPlanner::loadPathGrou
 // This will load the file "Example Path Group.path" and generate it different constraints for every path in the group
 std::vector<PathPlannerTrajectory> examplePathGroup2 = PathPlanner::loadPathGroup("Example Path Group", {PathConstraints(4_mps, 3_mps_sq), PathConstraints(2_mps, 2_mps_sq), PathConstraints(3_mps, 3_mps_sq)});
 ```
+
+## On-the-fly Generation
+This example uses the `generatePath` method to generate paths that have not been planned in advance with a .path file
+```C++
+#include <pathplanner/lib/PathPlannerTrajectory.h>
+#include <pathplanner/lib/PathPlanner.h>
+#include <pathplanner/lib/PathPoint.h>
+
+using namespace pathplanner;
+
+// Simple path without holonomic rotation. Stationary start/end. Max velocity of 4 m/s and max accel of 3 m/s^2
+PathPlannerTrajectory traj1 = PathPlanner.generatePath(
+    PathConstraints(4_mps, 3_mps_sq), 
+    PathPoint(frc::Translation2d(1_m, 1_m), frc::Rotation2d(0_deg)), // position, heading
+    PathPoint(frc::Translation2d(3_m, 3_m), frc::Rotation2d(45_deg)) // position, heading
+);
+
+// Simple path with holonomic rotation. Stationary start/end. Max velocity of 4 m/s and max accel of 3 m/s^2
+PathPlannerTrajectory traj2 = PathPlanner.generatePath(
+    PathConstraints(4_mps, 3_mps_sq), 
+    PathPoint(frc::Translation2d(1_m, 1_m), frc::Rotation2d(0_deg), frc::Rotation2d(0_deg)), // position, heading(direction of travel), holonomic rotation
+    PathPoint(frc::Translation2d(3_m, 3_m), frc::Rotation2d(45_deg), frc::Rotation2d(-90_deg) // position, heading(direction of travel) holonomic rotation
+);
+
+// More complex path with holonomic rotation. Non-zero starting velocity of 2 m/s. Max velocity of 4 m/s and max accel of 3 m/s^2
+PathPlannerTrajectory traj2 = PathPlanner.generatePath(
+    PathConstraints(4_mps, 3_mps_sq), 
+    PathPoint(frc::Translation2d(1_m, 1_m), frc::Rotation2d(0_deg), frc::Rotation2d(0_deg), 2_mps), // position, heading(direction of travel), holonomic rotation, velocity override
+    PathPoint(frc::Translation2d(3_m, 3_m), frc::Rotation2d(45_deg), frc::Rotation2d(-90_deg) // position, heading(direction of travel), holonomic rotation
+    {
+        PathPoint(frc::Translation2d(5_m, 3_m), frc::Rotation2d(0_deg), frc::Rotation2d(-30_deg)) // position, heading(direction of travel), holonomic rotation
+    }
+);
+```
