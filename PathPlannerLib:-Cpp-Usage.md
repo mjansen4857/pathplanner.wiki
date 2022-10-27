@@ -27,6 +27,9 @@ std::vector<PathPlannerTrajectory> examplePathGroup1 = PathPlanner::loadPathGrou
 
 // This will load the file "Example Path Group.path" and generate it different constraints for every path in the group
 std::vector<PathPlannerTrajectory> examplePathGroup2 = PathPlanner::loadPathGroup("Example Path Group", {PathConstraints(4_mps, 3_mps_sq), PathConstraints(2_mps, 2_mps_sq), PathConstraints(3_mps, 3_mps_sq)});
+
+// Get the wait time between the first two path segments that was configured in the GUI
+examplePathGroup2[0].getEndWaitTime();
 ```
 
 ## On-the-fly Generation
