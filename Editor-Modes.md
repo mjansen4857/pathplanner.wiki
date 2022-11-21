@@ -59,9 +59,25 @@ The "Edit Markers" editor mode is used to add/edit event markers along the path.
 The Marker Card is used to either add a new marker to the path or edit the selected marker. Markers can be selected by clicking on them, and unselected by clicking on the field.
 
 * **Delete Button:** Delete the selected marker. Only shown if a marker is selected.
-* **Marker Name:** Name of the marker.
+* **Events:** Names of the events to trigger. This should match the names in your event map.
 * **Position:** Position of the marker. Represented as a "percentage" along the path. For example, a marker halfway between the first two waypoints will have a position of `0.5`. A marker 25% of the way between the second and third waypoint will have a position of `1.25`. The position can also be changed with the slider next to the text box.
 * **Add Marker Button:** Adds a marker to the path with the given name and position. Only available if no marker is selected.
+
+## AutoBuilder Stop Event Card
+
+<img align="right" width="250" src="https://user-images.githubusercontent.com/9343077/203180287-54609fe7-6c41-4f9b-a029-3d349203d7ec.png" />
+<img align="right" width="250" src="https://user-images.githubusercontent.com/9343077/203180038-a8b4902d-ee1e-469d-a805-92ba1642ad38.png" />
+
+The AutoBuilder Stop Event Card is used to configure the events that the auto builder will run between paths. Stop events are automatically added to every stop point, as well as the start and end point of the path.
+
+* **Execution Behavior:** How the commands will be executed. Either sequential or parallel.
+* **Events:** Names of the events to trigger. This should match the names in your event map.
+* **Wait Behavior:** Configure the behavior of the wait time option at the stop event. Options are:
+    * **None:** There will be no wait at this stop event.
+    * **Before:** Wait for the configured wait time, then run the commands.
+    * **After:** Run the commands, then wait for the configured wait time.
+    * **Deadline:** Run the commands until the wait time elapses. Functions the same as a ParallelDeadlineGroup.
+* **Wait Time:** The wait time for the stop event in seconds.
 
 # Measure
 ![image](https://user-images.githubusercontent.com/9343077/197353778-5d20a9e0-5789-4aac-8a2a-1569a0bfa9c0.png)
