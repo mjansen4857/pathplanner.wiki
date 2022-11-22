@@ -1,3 +1,10 @@
+## PathPlannerLib Beta v2023.1.0
+* Added custom path following commands to C++ version
+* Added support for multiple events per marker
+* Added support for new "stop events"
+* Added new AutoBuilder functionality to generate full autonomous routines from path files
+* Removed event triggering from path following commands. This was not safe to use in command groups. This has been replaced with the `FollowPathWithEvents` command that will wrap the path following command and run events. This new command is safe to use in groups.
+
 ## PathPlannerLib Beta v2023.0.1
 * Fixed a PathPlannerLib server crash
 * Added `getEndWaitTime` methods to trajectories to get the wait time that was configured in the GUI
