@@ -70,13 +70,14 @@ The Marker Card is used to either add a new marker to the path or edit the selec
 
 The AutoBuilder Stop Event Card is used to configure the events that the auto builder will run between paths. Stop events are automatically added to every stop point, as well as the start and end point of the path.
 
-* **Execution Behavior:** How the commands will be executed. Either sequential or parallel.
+* **Execution Behavior:** How the commands will be executed. Either sequential, parallel, or parallel deadline. In the case of parallel deadline, the first event in the events list will be the deadline.
 * **Events:** Names of the events to trigger. This should match the names in your event map.
 * **Wait Behavior:** Configure the behavior of the wait time option at the stop event. Options are:
     * **None:** There will be no wait at this stop event.
     * **Before:** Wait for the configured wait time, then run the commands.
     * **After:** Run the commands, then wait for the configured wait time.
     * **Deadline:** Run the commands until the wait time elapses. Functions the same as a ParallelDeadlineGroup.
+    * **Minimum:** Stop event will take at least the configured wait time to execute, even if the other commands finish executing early.
 * **Wait Time:** The wait time for the stop event in seconds.
 
 # Measure
