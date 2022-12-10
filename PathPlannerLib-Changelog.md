@@ -1,3 +1,10 @@
+## PathPlannerLib Beta v2023.2.0
+* Added more constructor options for auto builders to take advantage of the constructor options for path following commands ([#166](https://github.com/mjansen4857/pathplanner/pull/166))
+* Added parallel deadline stop event behavior ([#167](https://github.com/mjansen4857/pathplanner/pull/167))
+* Added minimum wait behavior ([#168](https://github.com/mjansen4857/pathplanner/pull/168))
+* Build with Java 11 compatibility to maintain backwards-compatibility with 2022 WPILib
+* Added ability to manually choose control point lengths for on-the-fly generation ([#175](https://github.com/mjansen4857/pathplanner/pull/175))
+
 ## PathPlannerLib Beta v2023.1.0
 * Added custom path following commands to C++ version
 * Added support for multiple events per marker
