@@ -30,9 +30,6 @@ ArrayList<PathPlannerTrajectory> pathGroup2 = PathPlanner.loadPathGroup(
     new PathConstraints(4, 3), 
     new PathConstraints(2, 2), 
     new PathConstraints(3, 3));
-
-// Print the wait time between the first two path segments that was configured in the GUI
-System.out.println(pathGroup2.get(0).getEndWaitTimeSeconds());
 ```
 
 ## AutoBuilder
