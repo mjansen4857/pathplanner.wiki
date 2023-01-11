@@ -1,3 +1,6 @@
+# PathPlannerLib v2023.3.0
+* Automatically transform paths for the red alliance when using PathPlannerLib path following commands or auto builders
+
 # PathPlannerLib v2023.2.3
 ## Major changes since 2022
 * Added new AutoBuilder functionality to generate full autonomous routines from path files
