@@ -27,9 +27,59 @@ std::vector<PathPlannerTrajectory> examplePathGroup1 = PathPlanner::loadPathGrou
 
 // This will load the file "Example Path Group.path" and generate it different constraints for every path in the group
 std::vector<PathPlannerTrajectory> examplePathGroup2 = PathPlanner::loadPathGroup("Example Path Group", {PathConstraints(4_mps, 3_mps_sq), PathConstraints(2_mps, 2_mps_sq), PathConstraints(3_mps, 3_mps_sq)});
+```
 
-// Get the wait time between the first two path segments that was configured in the GUI
-examplePathGroup2[0].getEndWaitTime();
+## AutoBuilder
+This example will use PPLib's auto builder functionality to generate a full autonomous command. This will make use of path groups, event markers, and stop events to build a full auto. This specific example will use the SwerveAutoBuilder, but other options are available for Mecanum and Ramsete. Custom auto builders can easily be created by extending the BaseAutoBuilder class and overriding its methods to customize functionality.
+```C++
+#include <pathplanner/lib/auto/SwerveAutoBuilder.h>
+#include <pathplanner/lib/PathPlanner.h>
+
+using namespace pathplanner;
+
+// This will load the file "FullAuto.path" and generate it with a max velocity of 4 m/s and a max acceleration of 3 m/s^2
+// for every path in the group
+std::vector<PathPlannerTrajectory> pathGroup = PathPlanner::loadPathGroup("FullAuto", {PathConstraints(4_mps, 3_mps_sq)});
+
+// This is just an example event map. It would be better to have a constant, global event map
+// in your code that will be used by all path following commands/autobuilders.
+std::unordered_map<std::string, std::shared_ptr<frc2::Command>> eventMap;
+eventMap.emplace("marker1", std::make_shared<frc2::PrintCommand>("Passed Marker 1"));
+eventMap.emplace("intakeDown", std::make_shared<IntakeDown>());
+
+// Create the AutoBuilder. This only needs to be created once when robot code starts, not every time you want to create an auto command. A good place to put this could be in RobotContainer along with your subsystems
+
+SwerveAutoBuilder autoBuilder(
+    [this]() { return swerveSubsystem.getPose(); }, // Function to supply current robot pose
+    [this](auto initPose) { swerveSubsystem.resetPose(initPose); }, // Function used to reset odometry at the beginning of auto
+    PIDConstants(5.0, 0.0, 0.0), // PID constants to correct for translation error (used to create the X and Y PID controllers)
+    PIDConstants(0.5, 0.0, 0.0), // PID constants to correct for rotation error (used to create the rotation controller)
+    [this](auto speeds) { swerveSubsystem.driveFieldRelative(speeds); }, // Output function that accepts field relative ChassisSpeeds
+    eventMap, // Our event map
+    { swerveSubsystem }, // Drive requirements, usually just a single drive subsystem
+    true // Should the path be automatically mirrored depending on alliance color. Optional, defaults to true
+);
+
+CommandPtr fullAuto = autoBuilder.fullAuto(pathGroup);
+```
+
+## FollowPathWithEvents
+This example shows how to use the FollowPathWithEvents command. This command will run a given path following command, as well as trigger events at markers along the path.
+```C++
+// This will load the file "Example Path.path" and generate it with a max velocity of 4 m/s and a max acceleration of 3 m/s^2
+PathPlannerTrajectory examplePath = PathPlanner::loadPath("Example Path", PathConstrains(4, 3));
+
+// This is just an example event map. It would be better to have a constant, global event map
+// in your code that will be used by all path following commands.
+std::unordered_map<std::string, std::shared_ptr<frc2::Command> eventMap;
+eventMap.emplace("marker1", std::make_shared<frc2::PrintCommand>("Passed marker 1"));
+eventMap.emplace("intakeDown", std::make_shared<IntakeDown>());
+
+FollowPathWithEvents command(
+    getPathFollowingCommand(examplePath),
+    examplePath.getMarkers(),
+    eventMap
+);
 ```
 
 ## On-the-fly Generation
