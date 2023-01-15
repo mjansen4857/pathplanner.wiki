@@ -54,6 +54,7 @@ SwerveAutoBuilder autoBuilder = new SwerveAutoBuilder(
     new PIDConstants(0.5, 0.0, 0.0), // PID constants to correct for rotation error (used to create the rotation controller)
     driveSubsystem::setModuleStates, // Module states consumer used to output to the drive subsystem
     eventMap,
+    true, // Should the path be automatically mirrored depending on alliance color. Optional, defaults to true
     driveSubsystem // The drive subsystem. Used to properly set the requirements of path following commands
 );
 
@@ -125,6 +126,7 @@ public Command followTrajectoryCommand(PathPlannerTrajectory traj, boolean isFir
             new PIDController(0, 0, 0), // Y controller (usually the same values as X controller)
             new PIDController(0, 0, 0), // Rotation controller. Tune these values for your robot. Leaving them 0 will only use feedforwards.
             this::setModuleStates, // Module states consumer
+            true, // Should the path be automatically mirrored depending on alliance color. Optional, defaults to true
             this // Requires this drive subsystem
         )
     );
@@ -152,6 +154,7 @@ public Command followTrajectoryCommand(PathPlannerTrajectory traj, boolean isFir
             new PIDController(0, 0, 0), // Rotation controller. Tune these values for your robot. Leaving them 0 will only use feedforwards.
             3.0, // Max wheel velocity meters per second
             this::outputWheelSpeeds, // MecanumDriveWheelSpeeds consumer
+            true, // Should the path be automatically mirrored depending on alliance color. Optional, defaults to true
             this // Requires this drive subsystem
         )
     );
@@ -180,6 +183,7 @@ public Command followTrajectoryCommand(PathPlannerTrajectory traj, boolean isFir
             new PIDController(0, 0, 0), // Left controller. Tune these values for your robot. Leaving them 0 will only use feedforwards.
             new PIDController(0, 0, 0), // Right controller (usually the same values as left controller)
             this::outputVolts, // Voltage biconsumer
+            true, // Should the path be automatically mirrored depending on alliance color. Optional, defaults to true
             this // Requires this drive subsystem
         )
     );
