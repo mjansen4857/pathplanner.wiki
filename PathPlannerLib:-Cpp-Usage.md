@@ -92,21 +92,21 @@ This example uses the `generatePath` method to generate paths that have not been
 using namespace pathplanner;
 
 // Simple path without holonomic rotation. Stationary start/end. Max velocity of 4 m/s and max accel of 3 m/s^2
-PathPlannerTrajectory traj1 = PathPlanner.generatePath(
+PathPlannerTrajectory traj1 = PathPlanner::generatePath(
     PathConstraints(4_mps, 3_mps_sq), 
     PathPoint(frc::Translation2d(1_m, 1_m), frc::Rotation2d(0_deg)), // position, heading
     PathPoint(frc::Translation2d(3_m, 3_m), frc::Rotation2d(45_deg)) // position, heading
 );
 
 // Simple path with holonomic rotation. Stationary start/end. Max velocity of 4 m/s and max accel of 3 m/s^2
-PathPlannerTrajectory traj2 = PathPlanner.generatePath(
+PathPlannerTrajectory traj2 = PathPlanner::generatePath(
     PathConstraints(4_mps, 3_mps_sq), 
     PathPoint(frc::Translation2d(1_m, 1_m), frc::Rotation2d(0_deg), frc::Rotation2d(0_deg)), // position, heading(direction of travel), holonomic rotation
     PathPoint(frc::Translation2d(3_m, 3_m), frc::Rotation2d(45_deg), frc::Rotation2d(-90_deg) // position, heading(direction of travel) holonomic rotation
 );
 
 // More complex path with holonomic rotation. Non-zero starting velocity of 2 m/s. Max velocity of 4 m/s and max accel of 3 m/s^2
-PathPlannerTrajectory traj2 = PathPlanner.generatePath(
+PathPlannerTrajectory traj2 = PathPlanner::generatePath(
     PathConstraints(4_mps, 3_mps_sq), 
     PathPoint(frc::Translation2d(1_m, 1_m), frc::Rotation2d(0_deg), frc::Rotation2d(0_deg), 2_mps), // position, heading(direction of travel), holonomic rotation, velocity override
     PathPoint(frc::Translation2d(3_m, 3_m), frc::Rotation2d(45_deg), frc::Rotation2d(-90_deg) // position, heading(direction of travel), holonomic rotation
