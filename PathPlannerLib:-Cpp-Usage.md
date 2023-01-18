@@ -66,6 +66,12 @@ CommandPtr fullAuto = autoBuilder.fullAuto(pathGroup);
 ## FollowPathWithEvents
 This example shows how to use the FollowPathWithEvents command. This command will run a given path following command, as well as trigger events at markers along the path.
 ```C++
+#include <pathplanner/lib/PathPlannerTrajectory.h>
+#include <pathplanner/lib/PathPlanner.h>
+#include <pathplanner/lib/commands/FollowPathWithEvents.h>
+
+using namespace pathplanner;
+
 // This will load the file "Example Path.path" and generate it with a max velocity of 4 m/s and a max acceleration of 3 m/s^2
 PathPlannerTrajectory examplePath = PathPlanner::loadPath("Example Path", PathConstrains(4, 3));
 
