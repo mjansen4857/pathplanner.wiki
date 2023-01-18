@@ -56,7 +56,7 @@ SwerveAutoBuilder autoBuilder(
     PIDConstants(0.5, 0.0, 0.0), // PID constants to correct for rotation error (used to create the rotation controller)
     [this](auto speeds) { swerveSubsystem.driveFieldRelative(speeds); }, // Output function that accepts field relative ChassisSpeeds
     eventMap, // Our event map
-    { swerveSubsystem }, // Drive requirements, usually just a single drive subsystem
+    { &swerveSubsystem }, // Drive requirements, usually just a single drive subsystem
     true // Should the path be automatically mirrored depending on alliance color. Optional, defaults to true
 );
 
