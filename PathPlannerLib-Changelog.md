@@ -1,3 +1,7 @@
+# PathPlannerLib v2023.4.0
+* Added the ability to add custom logging callbacks to path following commands. Call the static `setLoggingCallbacks` method on the path following command you use to set the logging callbacks.
+* Changed path following commands and autobuilders to not mirror paths for the red alliance by default. This can be enabled with the `useAllianceColor` boolean
+
 # PathPlannerLib v2023.3.2
 * Automatically transform paths for the red alliance when using PathPlannerLib path following commands or auto builders
 
