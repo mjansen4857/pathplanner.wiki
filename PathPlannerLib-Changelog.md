@@ -1,3 +1,9 @@
+# PathPlannerLib v2023.4.2
+* Fixed C++ FollowPathWithEvents command requirements checks
+
+# PathPlannerLib v2023.4.1
+* Fixed C++ auto builder drivetrain type initialization
+
 # PathPlannerLib v2023.4.0
 * Added the ability to add custom logging callbacks to path following commands. Call the static `setLoggingCallbacks` method on the path following command you use to set the logging callbacks.
 * Changed path following commands and autobuilders to not mirror paths for the red alliance by default. This can be enabled with the `useAllianceColor` boolean
