@@ -107,7 +107,7 @@ PathPlannerTrajectory traj3 = PathPlanner.generatePath(
 ```
 
 ## PPSwerveControllerCommand
-This example shows a drivetrain subsystem method that will create command to follow a path and reset odometry if it is the first auto path. This method will also make use of event markers to trigger other commands while following.
+This example shows a drivetrain subsystem method that will create command to follow a path and reset odometry if it is the first auto path.
 ```Java
 // Assuming this method is part of a drivetrain subsystem that provides the necessary methods
 public Command followTrajectoryCommand(PathPlannerTrajectory traj, boolean isFirstPath) {
@@ -134,7 +134,7 @@ public Command followTrajectoryCommand(PathPlannerTrajectory traj, boolean isFir
 ```
 
 ## PPMecanumControllerCommand
-This example shows a drivetrain subsystem method that will create command to follow a path and reset odometry if it is the first auto path. This method will also make use of event markers to trigger other commands while following.
+This example shows a drivetrain subsystem method that will create command to follow a path and reset odometry if it is the first auto path.
 ```Java
 // Assuming this method is part of a drivetrain subsystem that provides the necessary methods
 public Command followTrajectoryCommand(PathPlannerTrajectory traj, boolean isFirstPath) {
@@ -162,7 +162,7 @@ public Command followTrajectoryCommand(PathPlannerTrajectory traj, boolean isFir
 ```
 
 ## PPRamseteCommand
-This example shows a drivetrain subsystem method that will create command to follow a path and reset odometry if it is the first auto path. This method will also make use of event markers to trigger other commands while following.
+This example shows a drivetrain subsystem method that will create command to follow a path and reset odometry if it is the first auto path.
 ```Java
 // Assuming this method is part of a drivetrain subsystem that provides the necessary methods
 public Command followTrajectoryCommand(PathPlannerTrajectory traj, boolean isFirstPath) {
