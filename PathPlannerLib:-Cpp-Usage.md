@@ -1,3 +1,5 @@
+[Documentation](https://mjansen4857.com/pathplanner/docs/cpp/html/)
+
 While the Java version of PathPlannerLib can function as a drop-in replacement of a WPILib trajectory, this is unfortunately not possible for the C++ version due to how inheritance works in C++. The C++ library is still designed to work very similarly to a WPILib trajectory, so any code that can follow one can easily be modified to run the PathPlanner version. This library fully utilizes the [WPILib Units Library](https://docs.wpilib.org/en/stable/docs/software/basic-programming/cpp-units.html) for any number with an associated unit.
 
 # Examples
