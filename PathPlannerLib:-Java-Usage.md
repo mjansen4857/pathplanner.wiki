@@ -1,4 +1,4 @@
-[Documentation](https://mjansen4857.com/pathplanner/docs/javadoc/)
+[Documentation](https://mjansen4857.com/pathplanner/docs/java/)
 
 The Java version of PathPlannerLib is designed as an extension of the WPILib trajectory library. This means that a path generated with PathPlanner should function as a drop-in replacement for a WPILib trajectory in any code that can that uses one, such as WPILib's included path followers. For custom path followers, each state in the path can be casted to the PathPlanner specific version to unlock added functionality such as holonomic mode.
 
