@@ -5,7 +5,6 @@
 In PathPlanner, paths are used to create one continuous motion from some start point to an end point. In other words, each path describes a singular segment of an autonomous routine. For instance, driving from the start point to pick up a game piece, driving from the game piece to a scoring position, and driving from the scoring position to an end position are all separate paths. Paths defined this way can be chained together and reused in the modular auto system.
 
 ## Waypoints
-
 Within paths, waypoints are the positions on the field the define the shape of the spline that the robot will follow. Each waypoint consists of two types of points: anchor points and control points. Anchor points define the exact position that the spline will pass through, and control points are used to define the heading, or tangent, of the spline as well as to fine-tune the shape of the spline via the control point's distance from its associated anchor point.
 
 Waypoints can be added to a path by double-clicking on the field within the path preview. A new waypoint will be added to the end of the path at the clicked location. Waypoints can be edited by click and drag in the path preview, or via the waypoints tree.
@@ -21,3 +20,46 @@ Waypoints can be added to a path by double-clicking on the field within the path
 * **Previous Control Length:** The distance between the anchor point and the previous control point in meters.
 * **Next Control Length:** The distance between the anchor point and the next control point in meters.
 * **Insert New Waypoint After Button:** Inserts a new waypoint after the selected waypoint.
+
+<br/><br/><br/><br/><br/>
+
+## Global Constraints
+<img width="400" align="right" alt="image" src="https://github.com/mjansen4857/pathplanner/assets/9343077/f8a337ba-937b-4b76-b649-cff5d7d9fbac">
+
+Global Constraints define the kinematic constraints of the robot along the entire path. These constraints will be used anywhere that is not covered by a constraints zone. The global constraints can be edited via the Global Constraints tree.
+
+<u>**Global Constraints Tree:**</u>
+* **Max Velocity:** The maximum velocity of the robot in meters/sec.
+* **Max Acceleration:** The maximum acceleration of the robot in meters/sec^2.
+* **Max Angular Velocity:** The maximum angular velocity of the robot in degrees/sec. **This is only available when holonomic mode is on.**
+* **Max Angular Acceleration:** The maximum angular acceleration of the robot in degrees/sec^2. **This is only available when holonomic mode is on.**
+
+<br/><br/><br/><br/><br/>
+
+## Goal End State
+<img width="400" align="right" alt="image" src="https://github.com/mjansen4857/pathplanner/assets/9343077/363045f3-cc60-4c8a-b60a-fdd61dfdcbb5">
+
+The goal end state defines the target state of the robot when the path ends. This can be edited via the goal end state tree, or the rotation (holonomic mode only) can be edited via click and drag in the path preview.
+
+<u>**Goal End State Tree:**</u>
+* **Velocity:** The velocity that the robot should end the path with, in meters/sec. Non-zero velocities means that the robot will not stop at the end point.
+* **Rotation:** The goal rotation for the robot at the end of the path, in degrees. **Only available when holonomic mode is on.**
+
+<br/><br/><br/><br/><br/><br/>
+
+## Rotation Targets
+<img width="400" align="right" alt="image" src="https://github.com/mjansen4857/pathplanner/assets/9343077/8cbec2a1-898c-43aa-b6ae-8e473457584d">
+
+Rotation targets define points along the path where the robot should target a given rotation. When path following, the robot will look ahead for the next rotation target, then attempt to rotate to its associated rotation. Rotation targets can be edited in the rotation targets tree. **This is only available when holonomic mode is on.**
+
+<u>**Rotation Targets Tree:**</u>
+* **Rotation:** The rotation that should be targeted, in degrees.
+* **Position Slider:** Controls the rotation target's waypoint relative position along the path.
+
+<br/><br/><br/><br/><br/><br/><br/>
+
+## Event Markers
+
+## Constraint Zones
+
+## Editor Settings
