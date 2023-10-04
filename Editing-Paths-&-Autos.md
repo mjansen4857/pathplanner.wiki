@@ -61,7 +61,13 @@ Rotation targets define points along the path where the robot should target a gi
 ## Event Markers
 <img width="400" align="right" alt="image" src="https://github.com/mjansen4857/pathplanner/assets/9343077/f7ec2f86-9840-470d-ad79-22661fb68023">
 
-Event markers define points along the path where other commands should be triggered while path following. Each event marker has a command group associated with it that can be used to build more complex functionality via adding named commands, wait commands, and nested command groups.
+Event markers define points along the path where other commands should be triggered while path following. Each event marker has a command group associated with it that can be used to build more complex functionality via adding named commands, wait commands, and nested command groups. Event markers can be edited via the event markers tree.
+
+<u>**Event Markers Tree:**</u>
+* **Position Slider:** Controls the event markers's waypoint relative position along the path.
+* **Command Tree:** Defines the command that will be run when reaching the event marker.
+
+<br/><br/><br/><br/><br/><br/><br/>
 
 ## Constraint Zones
 
