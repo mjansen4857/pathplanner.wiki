@@ -80,6 +80,9 @@ Constraint zones are used to change the kinematic constraints of the robot for a
 
 <br/>
 
+## Reversed
+This reversal checkbox is only available if holonomic mode is off. If selected, the robot will drive backwards when following this path.
+
 # Autos
 ![image](https://github.com/mjansen4857/pathplanner/assets/9343077/17b46556-b591-481c-a9f6-ecbdd2ef404d)
 
