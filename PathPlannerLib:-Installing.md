@@ -1,5 +1,5 @@
 # Java/C++ Teams
-PathPlannerLib can be added to your robot code project using the "Install New Libraries (online)" feature with the following json file:
+PathPlannerLib can be added to your robot code project using the "Install New Libraries (online)" feature with the following json file URL:
 ```
 https://3015rangerrobotics.github.io/pathplannerlib/PathplannerLib.json
 ```
