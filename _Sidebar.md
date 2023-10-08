@@ -20,6 +20,8 @@
 5. [Advanced Usage](#)
     * [Automatic Pathfinding](#)
     * [Custom Logging](#)
+    * [Path Groups](#)
+    * [Using Trajectories for Custom Commands](#)
     * [Using a Custom Path Following Command in Autos](#)
 
 # C++ Examples
@@ -30,4 +32,6 @@
 5. [Advanced Usage](#)
     * [Automatic Pathfinding](#)
     * [Custom Logging](#)
+    * [Path Groups](#)
+    * [Using Trajectories for Custom Commands](#)
     * [Using a Custom Path Following Command in Autos](#)
