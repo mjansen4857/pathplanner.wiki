@@ -9,11 +9,10 @@
     - [Navigation Grid Editor](https://github.com/mjansen4857/pathplanner/wiki/Navigation-Grid)
 * PathPlannerLib
     - [Installation](https://github.com/mjansen4857/pathplanner/wiki/PathPlannerLib:-Installing)
-    - Java
-        * [API Docs](https://mjansen4857.com/pathplanner/docs/java/)
-        * Examples
-            - Test
-    - C++
-        * [API Docs](https://mjansen4857.com/pathplanner/docs/cpp/)
-        * Examples
-            - Test
+    - [Java API Docs](https://mjansen4857.com/pathplanner/docs/java/)
+    - [C++ API Docs](https://mjansen4857.com/pathplanner/docs/cpp/)
+    <details><summary>Examples</summary>
+
+    * Test
+        
+    </details>
