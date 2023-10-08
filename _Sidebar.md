@@ -13,11 +13,11 @@
 - [C++ API Docs](https://mjansen4857.com/pathplanner/docs/cpp/)
 
 ### Java Examples
-1. Register Named Commands
-2. Build an Auto
-4. Follow a Single Path
-4. Create a Path On-the-fly
-5. Advanced Usage
+* Register Named Commands
+* Build an Auto
+* Follow a Single Path
+* Create a Path On-the-fly
+* Advanced Usage
     * Automatic Pathfinding
     * Custom Logging
     * Using a Custom Path Following Command in Autos
