@@ -27,6 +27,8 @@
 
 </details>
 
+### ~~[Example Project](#)~~
+
 # C++ Examples
 1. ~~[Register Named Commands](#)~~
 2. ~~[Build an Auto](#)~~
@@ -41,3 +43,5 @@
 * ~~[Using a Custom Path Following Command in Autos](#)~~
 
 </details>
+
+### ~~[Example Project](#)~~
