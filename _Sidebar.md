@@ -1,6 +1,6 @@
 [Home](https://github.com/mjansen4857/pathplanner/wiki)
 
-PathPlanner GUI
+# PathPlanner GUI
 - [Controls & Shortcuts](https://github.com/mjansen4857/pathplanner/wiki/Controls-&-Shortcuts)
 - [Editing Paths & Autos](https://github.com/mjansen4857/pathplanner/wiki/Editing-Paths-&-Autos)
 - [Navigation Menu](https://github.com/mjansen4857/pathplanner/wiki/Navigation-Menu)
@@ -9,7 +9,7 @@ PathPlanner GUI
 - [Telemetry Page](https://github.com/mjansen4857/pathplanner/wiki/Telemetry)
 - [Navigation Grid Editor](https://github.com/mjansen4857/pathplanner/wiki/Navigation-Grid)
 
-PathPlannerLib
+# PathPlannerLib
 - [Installation](https://github.com/mjansen4857/pathplanner/wiki/PathPlannerLib:-Installing)
 - [Java API Docs](https://mjansen4857.com/pathplanner/docs/java/)
 - [C++ API Docs](https://mjansen4857.com/pathplanner/docs/cpp/)
