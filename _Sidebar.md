@@ -13,25 +13,25 @@
 - [C++ API Docs](https://mjansen4857.com/pathplanner/docs/cpp/)
 
 # Java Examples
-1. [Register Named Commands](#)
-2. [Build an Auto](#)
-3. [Follow a Single Path](#)
-4. [Create a Path On-the-fly](#)
-5. [Advanced Usage](#)
-    * [Automatic Pathfinding](#)
-    * [Custom Logging](#)
-    * [Path Groups](#)
-    * [Using Trajectories for Custom Commands](#)
-    * [Using a Custom Path Following Command in Autos](#)
+1. ~~[Register Named Commands](#)~~
+2. ~~[Build an Auto](#)~~
+3. ~~[Follow a Single Path](#)~~
+4. ~~[Create a Path On-the-fly](#)~~
+5. **[Advanced Usage](#)**
+    * ~~[Automatic Pathfinding](#)~~
+    * ~~[Custom Logging](#)~~
+    * ~~[Path Groups](#)~~
+    * ~~[Using Trajectories for Custom Commands](#)~~
+    * ~~[Using a Custom Path Following Command in Autos](#)~~
 
 # C++ Examples
-1. [Register Named Commands](#)
-2. [Build an Auto](#)
-3. [Follow a Single Path](#)
-4. [Create a Path On-the-fly](#)
-5. [Advanced Usage](#)
-    * [Automatic Pathfinding](#)
-    * [Custom Logging](#)
-    * [Path Groups](#)
-    * [Using Trajectories for Custom Commands](#)
-    * [Using a Custom Path Following Command in Autos](#)
+1. ~~[Register Named Commands](#)~~
+2. ~~[Build an Auto](#)~~
+3. ~~[Follow a Single Path](#)~~
+4. ~~[Create a Path On-the-fly](#)~~
+5. **[Advanced Usage](#)**
+    * ~~[Automatic Pathfinding](#)~~
+    * ~~[Custom Logging](#)~~
+    * ~~[Path Groups](#)~~
+    * ~~[Using Trajectories for Custom Commands](#)~~
+    * ~~[Using a Custom Path Following Command in Autos](#)~~
