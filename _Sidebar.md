@@ -27,7 +27,7 @@
 
 </details>
 
-### ~~[Example Project](#)~~
+#### ~~[Example Project](#)~~
 
 # C++ Examples
 1. ~~[Register Named Commands](#)~~
@@ -44,4 +44,4 @@
 
 </details>
 
-### ~~[Example Project](#)~~
+#### ~~[Example Project](#)~~
