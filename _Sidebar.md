@@ -17,11 +17,11 @@
 2. ~~[Build an Auto](#)~~
 3. ~~[Follow a Single Path](#)~~
 4. ~~[Create a Path On-the-fly](#)~~
-5. ~~[Automatic Pathfinding](#)~~
-<details><summary><b>Advanced Usage</b></summary>
+5. ~~[Path Groups](#)~~
+6. ~~[Automatic Pathfinding](#)~~
+<details open><summary><b>Advanced Usage</b></summary>
 
 * ~~[Custom Logging](#)~~
-* ~~[Path Groups](#)~~
 * ~~[Using Trajectories for Custom Commands](#)~~
 * ~~[Using a Custom Path Following Command in Autos](#)~~
 
@@ -32,11 +32,11 @@
 2. ~~[Build an Auto](#)~~
 3. ~~[Follow a Single Path](#)~~
 4. ~~[Create a Path On-the-fly](#)~~
-5. ~~[Automatic Pathfinding](#)~~
-<details><summary><b>Advanced Usage</b></summary>
+5. ~~[Path Groups](#)~~
+6. ~~[Automatic Pathfinding](#)~~
+<details open><summary><b>Advanced Usage</b></summary>
 
 * ~~[Custom Logging](#)~~
-* ~~[Path Groups](#)~~
 * ~~[Using Trajectories for Custom Commands](#)~~
 * ~~[Using a Custom Path Following Command in Autos](#)~~
 
