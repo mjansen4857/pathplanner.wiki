@@ -1,5 +1,3 @@
-[Home](https://github.com/mjansen4857/pathplanner/wiki)
-
 # PathPlanner GUI
 - [Controls & Shortcuts](https://github.com/mjansen4857/pathplanner/wiki/Controls-&-Shortcuts)
 - [Editing Paths & Autos](https://github.com/mjansen4857/pathplanner/wiki/Editing-Paths-&-Autos)
@@ -13,8 +11,7 @@
 - [Installation](https://github.com/mjansen4857/pathplanner/wiki/PathPlannerLib:-Installing)
 - [Java API Docs](https://mjansen4857.com/pathplanner/docs/java/)
 - [C++ API Docs](https://mjansen4857.com/pathplanner/docs/cpp/)
-    <details><summary>Examples</summary>
 
-    * Test
-        
-    </details>
+    ## Examples
+    * Example 1
+    * Example 2
