@@ -17,7 +17,7 @@
 2. [Build an Auto](#)
 3. [Follow a Single Path](#)
 4. [Create a Path On-the-fly](#)
-5. Advanced Usage
+5. [Advanced Usage](#)
     * [Automatic Pathfinding](#)
     * [Custom Logging](#)
     * [Using a Custom Path Following Command in Autos](#)
@@ -27,7 +27,7 @@
 2. [Build an Auto](#)
 3. [Follow a Single Path](#)
 4. [Create a Path On-the-fly](#)
-5. Advanced Usage
+5. [Advanced Usage](#)
     * [Automatic Pathfinding](#)
     * [Custom Logging](#)
     * [Using a Custom Path Following Command in Autos](#)
