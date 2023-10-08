@@ -12,7 +12,7 @@
 - [Java API Docs](https://mjansen4857.com/pathplanner/docs/java/)
 - [C++ API Docs](https://mjansen4857.com/pathplanner/docs/cpp/)
 
-### Java Examples
+## PPLib Java Examples
 1. [Register Named Commands](#)
 2. [Build an Auto](#)
 3. [Follow a Single Path](#)
@@ -22,7 +22,7 @@
     * [Custom Logging](#)
     * [Using a Custom Path Following Command in Autos](#)
 
-### C++ Examples
+## PPLib C++ Examples
 1. [Register Named Commands](#)
 2. [Build an Auto](#)
 3. [Follow a Single Path](#)
