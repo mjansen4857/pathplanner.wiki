@@ -24,6 +24,7 @@
 * ~~[Custom Logging](#)~~
 * ~~[Using Trajectories for Custom Commands](#)~~
 * ~~[Using a Custom Path Following Command in Autos](#)~~
+* ~~[Dynamic Obstacle Avoidance](#)~~
 
 </details>
 
@@ -41,6 +42,7 @@
 * ~~[Custom Logging](#)~~
 * ~~[Using Trajectories for Custom Commands](#)~~
 * ~~[Using a Custom Path Following Command in Autos](#)~~
+* ~~[Dynamic Obstacle Avoidance](#)~~
 
 </details>
 
