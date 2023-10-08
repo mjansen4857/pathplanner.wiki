@@ -1,4 +1,5 @@
 # PathPlanner GUI
+
 - [Controls & Shortcuts](https://github.com/mjansen4857/pathplanner/wiki/Controls-&-Shortcuts)
 - [Editing Paths & Autos](https://github.com/mjansen4857/pathplanner/wiki/Editing-Paths-&-Autos)
 - [Navigation Menu](https://github.com/mjansen4857/pathplanner/wiki/Navigation-Menu)
