@@ -17,7 +17,7 @@
 2. Build an Auto
 4. Follow a Single Path
 4. Create a Path On-the-fly
-5. Automatic Pathfinding
-6. Advanced Usage
+5. Advanced Usage
+    * Automatic Pathfinding
     * Custom Logging
     * Using a Custom Path Following Command in Autos
