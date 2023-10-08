@@ -17,21 +17,27 @@
 2. ~~[Build an Auto](#)~~
 3. ~~[Follow a Single Path](#)~~
 4. ~~[Create a Path On-the-fly](#)~~
-5. **[Advanced Usage](#)**
-    * ~~[Automatic Pathfinding](#)~~
-    * ~~[Custom Logging](#)~~
-    * ~~[Path Groups](#)~~
-    * ~~[Using Trajectories for Custom Commands](#)~~
-    * ~~[Using a Custom Path Following Command in Autos](#)~~
+<details><summary><b>Advanced Usage</b></summary>
+
+* ~~[Automatic Pathfinding](#)~~
+* ~~[Custom Logging](#)~~
+* ~~[Path Groups](#)~~
+* ~~[Using Trajectories for Custom Commands](#)~~
+* ~~[Using a Custom Path Following Command in Autos](#)~~
+
+</details>
 
 # C++ Examples
 1. ~~[Register Named Commands](#)~~
 2. ~~[Build an Auto](#)~~
 3. ~~[Follow a Single Path](#)~~
 4. ~~[Create a Path On-the-fly](#)~~
-5. **[Advanced Usage](#)**
-    * ~~[Automatic Pathfinding](#)~~
-    * ~~[Custom Logging](#)~~
-    * ~~[Path Groups](#)~~
-    * ~~[Using Trajectories for Custom Commands](#)~~
-    * ~~[Using a Custom Path Following Command in Autos](#)~~
+<details><summary><b>Advanced Usage</b></summary>
+
+* ~~[Automatic Pathfinding](#)~~
+* ~~[Custom Logging](#)~~
+* ~~[Path Groups](#)~~
+* ~~[Using Trajectories for Custom Commands](#)~~
+* ~~[Using a Custom Path Following Command in Autos](#)~~
+
+</details>
