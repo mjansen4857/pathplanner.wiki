@@ -12,6 +12,6 @@
 - [Java API Docs](https://mjansen4857.com/pathplanner/docs/java/)
 - [C++ API Docs](https://mjansen4857.com/pathplanner/docs/cpp/)
 
-## Examples
+### Examples
 * Example 1
 * Example 2
