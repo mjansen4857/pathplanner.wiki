@@ -1,3 +1,5 @@
+![PathPlanner](https://github.com/mjansen4857/pathplanner/assets/9343077/9f6439a0-0128-4b86-a7ae-ab566377a81a)
+
 PathPlanner is a motion profile generator for FRC robots created by team 3015. Paths are generated in robot code with an easy to use vendor library, PathPlannerLib.
 
 # Using PathPlanner
