@@ -23,6 +23,7 @@ public Command followPathCommand(String pathName){
     // You must wrap the path following command in a FollowPathWithEvents command in order for event markers to work
     return new FollowPathWithEvents(
         new FollowPathHolonomic(
+            path,
             this::getPose, // Robot pose supplier
             this::resetPose, // Method to reset odometry (will be called if your auto has a starting pose)
             this::getRobotRelativeSpeeds, // ChassisSpeeds supplier. MUST BE ROBOT RELATIVE
@@ -34,6 +35,53 @@ public Command followPathCommand(String pathName){
                 0.4, // Drive base radius in meters. Distance from robot center to furthest module.
                 new ReplanningConfig() // Default path replanning config. See the API for the options here
             ),
+            this // Reference to this subsystem to set requirements
+        ),
+        path, // FollowPathWithEvents also requires the path
+        this::getPose // FollowPathWithEvents also requires the robot pose supplier
+    );
+}
+```
+
+## Ramsete
+```Java
+// Assuming this is a method in your drive subsystem
+public Command followPathCommand(String pathName){
+    PathPlannerPath path = PathPlannerPath.fromPathFile(pathName);
+
+    // You must wrap the path following command in a FollowPathWithEvents command in order for event markers to work
+    return new FollowPathWithEvents(
+        new FollowPathRamsete(
+            path,
+            this::getPose, // Robot pose supplier
+            this::resetPose, // Method to reset odometry (will be called if your auto has a starting pose)
+            this::getCurrentSpeeds, // Current ChassisSpeeds supplier
+            this::drive, // Method that will drive the robot given ChassisSpeeds
+            new ReplanningConfig(), // Default path replanning config. See the API for the options here
+            this // Reference to this subsystem to set requirements
+        ),
+        path, // FollowPathWithEvents also requires the path
+        this::getPose // FollowPathWithEvents also requires the robot pose supplier
+    );
+}
+```
+
+## LTV
+```Java
+// Assuming this is a method in your drive subsystem
+public Command followPathCommand(String pathName){
+    PathPlannerPath path = PathPlannerPath.fromPathFile(pathName);
+
+    // You must wrap the path following command in a FollowPathWithEvents command in order for event markers to work
+    return new FollowPathWithEvents(
+        new FollowPathLTV(
+            path,
+            this::getPose, // Robot pose supplier
+            this::resetPose, // Method to reset odometry (will be called if your auto has a starting pose)
+            this::getCurrentSpeeds, // Current ChassisSpeeds supplier
+            this::drive, // Method that will drive the robot given ChassisSpeeds
+            0.02, // Robot control loop period in seconds. Default is 0.02
+            new ReplanningConfig(), // Default path replanning config. See the API for the options here
             this // Reference to this subsystem to set requirements
         ),
         path, // FollowPathWithEvents also requires the path
