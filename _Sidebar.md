@@ -28,7 +28,7 @@
 
 </details>
 
-#### [Example Project](#) (Needs release first)
+#### [Example Project](#) (Work In Progress)
 
 # C++ Examples
 1. [Register Named Commands](https://github.com/mjansen4857/pathplanner/wiki/Cpp-Example:-Register-Named-Commands)
@@ -46,4 +46,4 @@
 
 </details>
 
-#### [Example Project](#) (Needs release first)
+#### [Example Project](#) (Work In Progress)
