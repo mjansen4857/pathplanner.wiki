@@ -30,13 +30,33 @@ Command pathfindingCommand = AutoBuilder.pathfindToPose(
     targetPose,
     constraints,
     0.0, // Goal end velocity in meters/sec
-    0.0 // Rotation delay distance. This is how far the robot should travel before attempting to rotate.
+    0.0 // Rotation delay distance in meters. This is how far the robot should travel before attempting to rotate.
 );
 ```
 
 ## Manual
 ```Java
-// TODO
+// Since we are using a holonomic drivetrain, the rotation component of this pose
+// represents the goal holonomic rotation
+Pose2d targetPose = new Pose2d(10, 5, Rotation2d.fromDegrees(180));
+
+// Create the constraints to use while pathfinding
+PathConstraints constraints = new PathConstraints(
+    3.0, 4.0, 
+    Units.degreesToRadians(540), Units.degreesToRadians(720));
+
+// See the "Follow a single path" example for more info on what gets passed here
+Command pathfindingCommand = new PathfindHolonomic(
+    targetPose,
+    constraints,
+    0.0, // Goal end velocity in m/s. Optional
+    swerveSubsystem::getPose,
+    swerveSubsystem::getRobotRelativeSpeeds,
+    swerveSubsystem::driveRobotRelative,
+    Constants.Swerve.pathFollowingConfig, // HolonomicPathFollwerConfig, see the API or "Follow a single path" example for more info
+    0.0, // Rotation delay distance in meters. This is how far the robot should travel before attempting to rotate. Optional
+    swerveSubsystem // Reference to drive subsystem to set requirements
+);
 ```
 
 # Pathfind Then Follow Path
@@ -57,11 +77,29 @@ PathConstraints constraints = new PathConstraints(
 Command pathfindingCommand = AutoBuilder.pathfindThenFollowPath(
     goalPath,
     constraints,
-    3.0 // Rotation delay distance. This is how far the robot should travel before attempting to rotate.
+    3.0 // Rotation delay distance in meters. This is how far the robot should travel before attempting to rotate.
 );
 ```
 
 ## Manual
 ```Java
-// TODO
+// Load the path we want to pathfind to and follow
+PathPlannerPath path = PathPlannerPath.fromPathFile("Example Human Player Pickup");
+
+// Create the constraints to use while pathfinding
+PathConstraints constraints = new PathConstraints(
+    3.0, 4.0, 
+    Units.degreesToRadians(540), Units.degreesToRadians(720));
+
+// See the "Follow a single path" example for more info on what gets passed here
+Command pathfindingCommand = new PathfindThenFollowPathHolonomic(
+    path,
+    constraints,
+    swerveSubsystem::getPose,
+    swerveSubsystem::getRobotRelativeSpeeds,
+    swerveSubsystem::driveRobotRelative,
+    Constants.Swerve.pathFollowingConfig, // HolonomicPathFollwerConfig, see the API or "Follow a single path" example for more info
+    3.0, // Rotation delay distance in meters. This is how far the robot should travel before attempting to rotate. Optional
+    swerveSubsystem // Reference to drive subsystem to set requirements
+);
 ```
