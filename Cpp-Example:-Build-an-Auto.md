@@ -66,19 +66,26 @@ DriveSubsystem::DriveSubsystem(){
 
 ## LTV
 This example will use the default LTV configuration. If you would like to customize the qelems and relems terms, there is another AutoBuilder configuration method with that option.
-```Java
-public DriveSubsystem(){
+```C++
+#include <pathplanner/lib/auto/AutoBuilder.h>
+#include <pathplanner/lib/util/ReplanningConfig.h>
+#include <frc/geometry/Pose2d.h>
+#include <frc/kinematics/ChassisSpeeds.h>
+
+using namespace pathplanner;
+
+DriveSubsystem::DriveSubsystem(){
     // Do all subsystem initialization here
     // ...
 
     // Configure the AutoBuilder last
-    AutoBuilder.configureLTV(
-        this::getPose, // Robot pose supplier
-        this::resetPose, // Method to reset odometry (will be called if your auto has a starting pose)
-        this::getCurrentSpeeds, // Current ChassisSpeeds supplier
-        this::drive, // Method that will drive the robot given ChassisSpeeds
-        0.02, // Robot control loop period in seconds. Default is 0.02
-        new ReplanningConfig(), // Default path replanning config. See the API for the options here
+    AutoBuilder::configureLTV(
+        [this](){ return getPose(); }, // Robot pose supplier
+        [this](frc::Pose2d pose){ resetPose(pose); }, // Method to reset odometry (will be called if your auto has a starting pose)
+        [this](){ return getRobotRelativeSpeeds(); }, // ChassisSpeeds supplier. MUST BE ROBOT RELATIVE
+        [this](frc::ChassisSpeeds speeds){ driveRobotRelative(speeds); }, // Method that will drive the robot given ROBOT RELATIVE ChassisSpeeds
+        0.02_s, // Robot control loop period in seconds. Default is 0.02
+        ReplanningConfig(), // Default path replanning config. See the API for the options here
         this // Reference to this subsystem to set requirements
     );
 }
@@ -87,8 +94,12 @@ public DriveSubsystem(){
 # Create an Auto
 After you have configured the AutoBuilder, creating an auto is as simple as constructing a `PathPlannerAuto` with the name of the auto you made in the GUI.
 
-```Java
-public Command getAutonomousCommand(){
-    return new PathPlannerAuto("Example Auto");
+```C++
+#include <pathplanner/lib/commands/PathPlannerAuto.h>
+
+using namespace pathplanner;
+
+frc2::CommandPtr RobotContainer::getAutonomousCommand(){
+    return PathPlannerAuto("Example Auto").ToPtr();
 }
 ```
