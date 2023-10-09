@@ -64,7 +64,7 @@ frc2::CommandPtr  DriveSubsystem::followPathCommand(std::string pathName){
 
     // You must wrap the path following command in a FollowPathWithEvents command in order for event markers to work
     return FollowPathWithEvents(
-        FollowPathHolonomic(
+        FollowPathRamsete(
             path,
             [this](){ return getPose(); }, // Robot pose supplier
             [this](frc::Pose2d pose){ resetPose(pose); }, // Method to reset odometry (will be called if your auto has a starting pose)
@@ -91,7 +91,7 @@ frc2::CommandPtr  DriveSubsystem::followPathCommand(std::string pathName){
 
     // You must wrap the path following command in a FollowPathWithEvents command in order for event markers to work
     return FollowPathWithEvents(
-        FollowPathHolonomic(
+        FollowPathLTV(
             path,
             [this](){ return getPose(); }, // Robot pose supplier
             [this](frc::Pose2d pose){ resetPose(pose); }, // Method to reset odometry (will be called if your auto has a starting pose)
