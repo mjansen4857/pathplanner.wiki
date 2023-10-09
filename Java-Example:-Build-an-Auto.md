@@ -67,3 +67,12 @@ public DriveSubsystem(){
     );
 }
 ```
+
+# Create an Auto
+After you have configured the AutoBuilder, creating an auto is as simple as constructing a `PathPlannerAuto` with the name of the auto you made in the GUI.
+
+```Java
+public Command getAutonomousCommand(){
+    return new PathPlannerAuto("Example Auto");
+}
+```
