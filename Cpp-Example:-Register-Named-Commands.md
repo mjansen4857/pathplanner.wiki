@@ -4,6 +4,7 @@ All named commands are registered via static methods in the `NamedCommands` clas
 
 ```C++
 #include <pathplanner/lib/auto/NamedCommands.h>
+#include <memory>
 
 using namespace pathplanner;
 
