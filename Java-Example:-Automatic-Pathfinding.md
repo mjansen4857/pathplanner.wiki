@@ -40,7 +40,7 @@ Command pathfindingCommand = AutoBuilder.pathfindToPose(
 ```
 
 # Pathfind Then Follow Path
-![Pathfind Then Follow Path](https://github.com/mjansen4857/pathplanner/assets/9343077/d4b0c6a2-9521-4b0c-a0ec-feb0bcb5e5ae)
+![Pathfind Then Follow Path](https://github.com/mjansen4857/pathplanner/assets/9343077/4da62ba1-4014-4b9c-bc6c-49647248271d)
 
 ## AutoBuilder
 The easiest way to create a pathfinding command is by using `AutoBuilder`. See [Java Example: Build an Auto](https://github.com/mjansen4857/pathplanner/wiki/Java-Example:-Build-an-Auto) to configure `AutoBuilder`.
@@ -57,7 +57,7 @@ PathConstraints constraints = new PathConstraints(
 Command pathfindingCommand = AutoBuilder.pathfindThenFollowPath(
     goalPath,
     constraints,
-    0.0 // Rotation delay distance. This is how far the robot should travel before attempting to rotate.
+    3.0 // Rotation delay distance. This is how far the robot should travel before attempting to rotate.
 );
 ```
 
