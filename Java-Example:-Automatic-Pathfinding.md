@@ -5,7 +5,9 @@ A few important considerations to note before attempting to use these commands:
 * You have no control of the robot's heading at the start and end points. In other words, you can't attempt to pathfind to a position to the left of the robot, but have it arrive at that point while moving to the right. The shortest path from A to B will be used.
 * Because of the above, this is more difficult to get great results with a differential drivetrain. It will still be possible, you just need to take more care with it. For example, doing a turn in place command if your robot is not facing the direction it will travel when pathfinding.
 * Even with a holonomic drive train, its not that great at lining up with things (for example, a human player station) because of the heading restriction. This is why the ability to chain paths together exist. It is recommended to create a pre-planned path for doing the final line up with something, then pathfind to that path.
+* The AD* algorithm used for pathfinding does not just produce one path, it produces a few as it further refines the path in the background. In some rare cares, the robot could start moving in one direction, then switch to the other direction when AD* figures out that direction is more optimal.
 
 The following examples will only show the holonomic command variants. But, the Ramsete and LTV variants are very similar and will have similar config to their normal path following command versions.
 
 # Pathfind to Pose
+![Pathfind to Pose](https://github.com/mjansen4857/pathplanner/assets/9343077/6c898a69-7f8d-4901-b285-99a74255a91d)
