@@ -35,7 +35,7 @@
 2. [Build an Auto](https://github.com/mjansen4857/pathplanner/wiki/Cpp-Example:-Build-an-Auto)
 3. [Follow a Single Path](https://github.com/mjansen4857/pathplanner/wiki/Cpp-Example:-Follow-a-Single-Path)
 4. [Create a Path On-the-fly](https://github.com/mjansen4857/pathplanner/wiki/Cpp-Example:-Create-a-Path-On‐the‐fly)
-5. ~~[Path Groups](#)~~
+5. [Path Groups](https://github.com/mjansen4857/pathplanner/wiki/Cpp-Example:-Path-Groups)
 6. ~~[Automatic Pathfinding](#)~~
 <details><summary><b>Advanced Usage</b></summary>
 
