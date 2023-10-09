@@ -8,10 +8,11 @@ All named commands are registered via static methods in the `NamedCommands` clas
 using namespace pathplanner;
 
 RobotContainer::RobotContainer() : m_swerve(), m_exampleSubsystem() {
-    // Register Named Commands. You must pass a shared_ptr to the command, not the command directly, or a CommandPtr
-    NamedCommands::registerCommand("autoBalance", std::shared_ptr<frc2::Command>(swerve.autoBalanceCommand())); // CommandPtr to shared_ptr
-    NamedCommands::registerCommand("exampleCommand", exampleSubsystem.exampleCommand());
-    NamedCommands::registerCommand("someOtherCommand", new SomeOtherCommand());
+    // Register Named Commands. You must pass either a CommandPtr or a shared_ptr to the command, not the command directly.
+    NamedCommands::registerCommand("autoBalance", std::move(m_swerve.autoBalanceCommand())); // <- This example method returns CommandPtr
+    NamedCommands::registerCommand("exampleCommand", std::move(m_exampleSubsystem.exampleCommand())); // <- This example method returns CommandPtr
+    NamedCommands::registerCommand("someOtherCommand", std::move(SomeOtherCommand().ToPtr()));
+    NamedCommands::registerCommand("someOtherCommandShared", std::make_shared<frc2::SomeOtherCommand>());
 
     // Do all other initialization
     configureButtonBindings();
