@@ -11,3 +11,6 @@ The following examples will only show the holonomic command variants. But, the R
 
 # Pathfind to Pose
 ![Pathfind to Pose](https://github.com/mjansen4857/pathplanner/assets/9343077/6c898a69-7f8d-4901-b285-99a74255a91d)
+
+# Pathfind Then Follow Path
+![Pathfind Then Follow Path](https://github.com/mjansen4857/pathplanner/assets/9343077/d4b0c6a2-9521-4b0c-a0ec-feb0bcb5e5ae)
