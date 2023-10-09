@@ -14,8 +14,22 @@ The following examples will only show the holonomic command variants. But, the R
 ![Pathfind to Pose](https://github.com/mjansen4857/pathplanner/assets/9343077/6c898a69-7f8d-4901-b285-99a74255a91d)
 
 ## AutoBuilder
+The easiest way to create a pathfinding command is by using `AutoBuilder`. See [Java Example: Build an Auto](https://github.com/mjansen4857/pathplanner/wiki/Java-Example:-Build-an-Auto) to configure `AutoBuilder`.
 ```Java
-// TODO
+// Since we are using a holonomic drivetrain, the rotation component of this pose
+// represents the goal holonomic rotation
+Pose2d targetPose = new Pose2d(10, 5, Rotation2d.fromDegrees(180));
+
+// Create the constraints to use while pathfinding
+PathConstraints constraints = new PathConstraints(3.0, 4.0, Units.degreesToRadians(540), Units.degreesToRadians(720));
+
+// Since AutoBuilder is configured, we can use it to build pathfinding commands
+Command pathfindingCommand = AutoBuilder.pathfindToPose(
+    targetPose,
+    constraints,
+    0.0, // Goal end velocity in meters/sec
+    0.0 // Rotation delay distance. This is how far the robot should travel before attempting to rotate.
+);
 ```
 
 ## Manual
@@ -27,8 +41,20 @@ The following examples will only show the holonomic command variants. But, the R
 ![Pathfind Then Follow Path](https://github.com/mjansen4857/pathplanner/assets/9343077/d4b0c6a2-9521-4b0c-a0ec-feb0bcb5e5ae)
 
 ## AutoBuilder
+The easiest way to create a pathfinding command is by using `AutoBuilder`. See [Java Example: Build an Auto](https://github.com/mjansen4857/pathplanner/wiki/Java-Example:-Build-an-Auto) to configure `AutoBuilder`.
 ```Java
-// TODO
+// Load the path we want to pathfind to and follow
+PathPlannerPath path = PathPlannerPath.fromPathFile("Example Human Player Pickup");
+
+// Create the constraints to use while pathfinding. The constraints defined in the path will only be used for the path.
+PathConstraints constraints = new PathConstraints(3.0, 4.0, Units.degreesToRadians(540), Units.degreesToRadians(720));
+
+// Since AutoBuilder is configured, we can use it to build pathfinding commands
+Command pathfindingCommand = AutoBuilder.pathfindThenFollowPath(
+    goalPath,
+    constraints,
+    0.0 // Rotation delay distance. This is how far the robot should travel before attempting to rotate.
+);
 ```
 
 ## Manual
