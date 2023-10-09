@@ -21,7 +21,9 @@ The easiest way to create a pathfinding command is by using `AutoBuilder`. See [
 Pose2d targetPose = new Pose2d(10, 5, Rotation2d.fromDegrees(180));
 
 // Create the constraints to use while pathfinding
-PathConstraints constraints = new PathConstraints(3.0, 4.0, Units.degreesToRadians(540), Units.degreesToRadians(720));
+PathConstraints constraints = new PathConstraints(
+    3.0, 4.0, 
+    Units.degreesToRadians(540), Units.degreesToRadians(720));
 
 // Since AutoBuilder is configured, we can use it to build pathfinding commands
 Command pathfindingCommand = AutoBuilder.pathfindToPose(
@@ -47,7 +49,9 @@ The easiest way to create a pathfinding command is by using `AutoBuilder`. See [
 PathPlannerPath path = PathPlannerPath.fromPathFile("Example Human Player Pickup");
 
 // Create the constraints to use while pathfinding. The constraints defined in the path will only be used for the path.
-PathConstraints constraints = new PathConstraints(3.0, 4.0, Units.degreesToRadians(540), Units.degreesToRadians(720));
+PathConstraints constraints = new PathConstraints(
+    3.0, 4.0, 
+    Units.degreesToRadians(540), Units.degreesToRadians(720));
 
 // Since AutoBuilder is configured, we can use it to build pathfinding commands
 Command pathfindingCommand = AutoBuilder.pathfindThenFollowPath(
