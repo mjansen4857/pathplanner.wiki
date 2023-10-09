@@ -13,7 +13,7 @@
 - [C++ API Docs](https://mjansen4857.com/pathplanner/docs/cpp/)
 
 # Java Examples
-1. ~~[Register Named Commands](#)~~
+1. [Register Named Commands](https://github.com/mjansen4857/pathplanner/wiki/Java-Example:-Register-Named-Commands)
 2. ~~[Build an Auto](#)~~
 3. ~~[Follow a Single Path](#)~~
 4. ~~[Create a Path On-the-fly](#)~~
