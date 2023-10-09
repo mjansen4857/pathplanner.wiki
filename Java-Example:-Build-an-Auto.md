@@ -28,3 +28,42 @@ public SwerveSubsystem(){
     );
 }
 ```
+
+## Ramsete
+This example will use the default Ramsete configuration. If you would like to customize the b and zeta terms, there is another AutoBuilder configuration method with that option.
+```Java
+public DriveSubsystem(){
+    // Do all subsystem initialization here
+    // ...
+
+    // Configure the AutoBuilder last
+    AutoBuilder.configureRamsete(
+        this::getPose, // Robot pose supplier
+        this::resetPose, // Method to reset odometry (will be called if your auto has a starting pose)
+        this::getCurrentSpeeds, // Current ChassisSpeeds supplier
+        this::drive, // Method that will drive the robot given ChassisSpeeds
+        new ReplanningConfig(), // Default path replanning config. See the API for the options here
+        this // Reference to this subsystem to set requirements
+    );
+}
+```
+
+## LTV
+This example will use the default LTV configuration. If you would like to customize the qelems and relems terms, there is another AutoBuilder configuration method with that option.
+```Java
+public DriveSubsystem(){
+    // Do all subsystem initialization here
+    // ...
+
+    // Configure the AutoBuilder last
+    AutoBuilder.configureLTV(
+        this::getPose, // Robot pose supplier
+        this::resetPose, // Method to reset odometry (will be called if your auto has a starting pose)
+        this::getCurrentSpeeds, // Current ChassisSpeeds supplier
+        this::drive, // Method that will drive the robot given ChassisSpeeds
+        0.02, // Robot control loop period in seconds. Default is 0.02
+        new ReplanningConfig(), // Default path replanning config. See the API for the options here
+        this // Reference to this subsystem to set requirements
+    );
+}
+```
