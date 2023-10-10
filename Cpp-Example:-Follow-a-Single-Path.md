@@ -34,7 +34,6 @@ frc2::CommandPtr  DriveSubsystem::followPathCommand(std::string pathName){
         FollowPathHolonomic(
             path,
             [this](){ return getPose(); }, // Robot pose supplier
-            [this](frc::Pose2d pose){ resetPose(pose); }, // Method to reset odometry (will be called if your auto has a starting pose)
             [this](){ return getRobotRelativeSpeeds(); }, // ChassisSpeeds supplier. MUST BE ROBOT RELATIVE
             [this](frc::ChassisSpeeds speeds){ driveRobotRelative(speeds); }, // Method that will drive the robot given ROBOT RELATIVE ChassisSpeeds
             HolonomicPathFollowerConfig( // HolonomicPathFollowerConfig, this should likely live in your Constants class
@@ -67,7 +66,6 @@ frc2::CommandPtr  DriveSubsystem::followPathCommand(std::string pathName){
         FollowPathRamsete(
             path,
             [this](){ return getPose(); }, // Robot pose supplier
-            [this](frc::Pose2d pose){ resetPose(pose); }, // Method to reset odometry (will be called if your auto has a starting pose)
             [this](){ return getRobotRelativeSpeeds(); }, // ChassisSpeeds supplier. MUST BE ROBOT RELATIVE
             [this](frc::ChassisSpeeds speeds){ driveRobotRelative(speeds); }, // Method that will drive the robot given ROBOT RELATIVE ChassisSpeeds
             ReplanningConfig(), // Default path replanning config. See the API for the options here
@@ -94,7 +92,6 @@ frc2::CommandPtr  DriveSubsystem::followPathCommand(std::string pathName){
         FollowPathLTV(
             path,
             [this](){ return getPose(); }, // Robot pose supplier
-            [this](frc::Pose2d pose){ resetPose(pose); }, // Method to reset odometry (will be called if your auto has a starting pose)
             [this](){ return getRobotRelativeSpeeds(); }, // ChassisSpeeds supplier. MUST BE ROBOT RELATIVE
             [this](frc::ChassisSpeeds speeds){ driveRobotRelative(speeds); }, // Method that will drive the robot given ROBOT RELATIVE ChassisSpeeds
             0.02_s, // Robot control loop period in seconds. Default is 0.02
