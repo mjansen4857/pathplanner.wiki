@@ -39,7 +39,7 @@
 6. [Automatic Pathfinding](https://github.com/mjansen4857/pathplanner/wiki/Cpp-Example:-Automatic-Pathfinding)
 <details><summary><b>Advanced Usage</b></summary>
 
-* ~~[Custom Logging](#)~~
+* [Custom Logging](https://github.com/mjansen4857/pathplanner/wiki/Cpp-Example:-Custom-Logging)
 * ~~[Using Trajectories for Custom Commands](#)~~
 * ~~[Using a Custom Path Following Command in Autos](#)~~
 * ~~[Dynamic Obstacle Avoidance](#)~~
