@@ -62,7 +62,7 @@ frc2::CommandPtr pathfindingCommand = PathfindHolonomic(
     [this](){ return getPose(); },
     [this](){ return getRobotRelativeSpeeds(); },
     [this](frc::ChassisSpeeds speeds){ driveRobotRelative(speeds); }, // HolonomicPathFollwerConfig, see the API or "Follow a single path" example for more info
-    Constants.Swerve.pathFollowingConfig, // HolonomicPathFollwerConfig, see the API or "Follow a single path" example for more info
+    Constants::Swerve::pathFollowingConfig, // HolonomicPathFollwerConfig, see the API or "Follow a single path" example for more info
     this, // Pointer to drive subsystem to set requirements
     0.0_m // Rotation delay distance in meters. This is how far the robot should travel before attempting to rotate. Optional
 ).ToPtr();
@@ -116,7 +116,7 @@ frc2::CommandPtr pathfindingCommand = PathfindThenFollowPathHolonomic(
     [this](){ return getPose(); },
     [this](){ return getRobotRelativeSpeeds(); },
     [this](frc::ChassisSpeeds speeds){ driveRobotRelative(speeds); }, // HolonomicPathFollwerConfig, see the API or "Follow a single path" example for more info
-    Constants.Swerve.pathFollowingConfig, // HolonomicPathFollwerConfig, see the API or "Follow a single path" example for more info
+    Constants::Swerve::pathFollowingConfig, // HolonomicPathFollwerConfig, see the API or "Follow a single path" example for more info
     this, // Reference to drive subsystem to set requirements
     3.0_m, // Rotation delay distance in meters. This is how far the robot should travel before attempting to rotate. Optional
 ).ToPtr();
