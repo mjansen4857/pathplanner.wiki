@@ -75,7 +75,7 @@ PathConstraints constraints = new PathConstraints(
 
 // Since AutoBuilder is configured, we can use it to build pathfinding commands
 Command pathfindingCommand = AutoBuilder.pathfindThenFollowPath(
-    goalPath,
+    path,
     constraints,
     3.0 // Rotation delay distance in meters. This is how far the robot should travel before attempting to rotate.
 );
