@@ -60,7 +60,6 @@ frc2::CommandPtr pathfindingCommand = PathfindHolonomic(
     constraints,
     0.0_mps, // Goal end velocity in m/s. Optional
     [this](){ return getPose(); },
-    [this](frc::Pose2d pose){ resetPose(pose); },
     [this](){ return getRobotRelativeSpeeds(); },
     [this](frc::ChassisSpeeds speeds){ driveRobotRelative(speeds); }, // HolonomicPathFollwerConfig, see the API or "Follow a single path" example for more info
     Constants.Swerve.pathFollowingConfig, // HolonomicPathFollwerConfig, see the API or "Follow a single path" example for more info
@@ -115,7 +114,6 @@ frc2::CommandPtr pathfindingCommand = PathfindThenFollowPathHolonomic(
     path,
     constraints,
     [this](){ return getPose(); },
-    [this](frc::Pose2d pose){ resetPose(pose); },
     [this](){ return getRobotRelativeSpeeds(); },
     [this](frc::ChassisSpeeds speeds){ driveRobotRelative(speeds); }, // HolonomicPathFollwerConfig, see the API or "Follow a single path" example for more info
     Constants.Swerve.pathFollowingConfig, // HolonomicPathFollwerConfig, see the API or "Follow a single path" example for more info
