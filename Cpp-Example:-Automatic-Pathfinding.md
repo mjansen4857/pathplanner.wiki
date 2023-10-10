@@ -54,15 +54,17 @@ PathConstraints constraints = PathConstraints(
     540_deg_per_s, 720_deg_per_s);
 
 // See the "Follow a single path" example for more info on what gets passed here
+// Assuming this is somewhere in the drive subsystem, so using "this"
 frc2::CommandPtr pathfindingCommand = PathfindHolonomic(
     targetPose,
     constraints,
     0.0_mps, // Goal end velocity in m/s. Optional
-    swerveSubsystem::getPose,
-    swerveSubsystem::getRobotRelativeSpeeds,
-    swerveSubsystem::driveRobotRelative,
-    Constants::Swerve::pathFollowingConfig, // HolonomicPathFollwerConfig, see the API or "Follow a single path" example for more info
-    &swerveSubsystem, // Pointer to drive subsystem to set requirements
+    [this](){ return getPose(); },
+    [this](frc::Pose2d pose){ resetPose(pose); },
+    [this](){ return getRobotRelativeSpeeds(); },
+    [this](frc::ChassisSpeeds speeds){ driveRobotRelative(speeds); }, // HolonomicPathFollwerConfig, see the API or "Follow a single path" example for more info
+    Constants.Swerve.pathFollowingConfig, // HolonomicPathFollwerConfig, see the API or "Follow a single path" example for more info
+    this, // Pointer to drive subsystem to set requirements
     0.0_m // Rotation delay distance in meters. This is how far the robot should travel before attempting to rotate. Optional
 ).ToPtr();
 ```
@@ -108,14 +110,16 @@ PathConstraints constraints = PathConstraints(
     540_deg_per_s, 720_deg_per_s);
 
 // See the "Follow a single path" example for more info on what gets passed here
+// Assuming this is somewhere in the drive subsystem, so using "this"
 frc2::CommandPtr pathfindingCommand = PathfindThenFollowPathHolonomic(
     path,
     constraints,
-    swerveSubsystem::getPose,
-    swerveSubsystem::getRobotRelativeSpeeds,
-    swerveSubsystem::driveRobotRelative,
+    [this](){ return getPose(); },
+    [this](frc::Pose2d pose){ resetPose(pose); },
+    [this](){ return getRobotRelativeSpeeds(); },
+    [this](frc::ChassisSpeeds speeds){ driveRobotRelative(speeds); }, // HolonomicPathFollwerConfig, see the API or "Follow a single path" example for more info
     Constants.Swerve.pathFollowingConfig, // HolonomicPathFollwerConfig, see the API or "Follow a single path" example for more info
-    &swerveSubsystem, // Reference to drive subsystem to set requirements
+    this, // Reference to drive subsystem to set requirements
     3.0_m, // Rotation delay distance in meters. This is how far the robot should travel before attempting to rotate. Optional
 ).ToPtr();
 ```
