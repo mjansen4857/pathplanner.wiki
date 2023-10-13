@@ -8,9 +8,9 @@ using namespace pathplanner;
 // Create a vector of bezier points from poses. Each pose represents one waypoint. 
 // The rotation component of the pose should be the direction of travel. Do not use holonomic rotation.
 std::vector<frc::Pose2d> poses{
-    frc::Pose2d(1.0_m, 1.0_m, frc::Rotation2d(0_deg),
-    frc::Pose2d(3.0_m, 1.0_m, frc::Rotation2d(0_deg),
-    frc::Pose2d(5.0_m, 3.0_m, frc::Rotation2d(90_deg)
+    frc::Pose2d(1.0_m, 1.0_m, frc::Rotation2d(0_deg)),
+    frc::Pose2d(3.0_m, 1.0_m, frc::Rotation2d(0_deg)),
+    frc::Pose2d(5.0_m, 3.0_m, frc::Rotation2d(90_deg))
 };
 std::vector<frc::Translation2d> bezierPoints = PathPlannerPath::bezierFromPoses(poses);
 
