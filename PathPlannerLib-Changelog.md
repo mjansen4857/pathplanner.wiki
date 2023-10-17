@@ -1,3 +1,6 @@
+# PathPlannerLib v2024.0.0-beta-1
+* 2024 Reworks. Check [CD Post](https://www.chiefdelphi.com/t/pathplanner-2024-beta/442364) for more info
+
 # PathPlannerLib v2023.4.2
 * Fixed C++ FollowPathWithEvents command requirements checks
 
