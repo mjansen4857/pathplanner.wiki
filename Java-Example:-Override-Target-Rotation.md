@@ -10,7 +10,7 @@ public SwerveSubsystem(){
     PPHolonomicDriveController.setRotationTargetOverride(this::getRotationTargetOverride);
 }
 
-public Optional<Rotation2d>> getRotationTargetOverride(){
+public Optional<Rotation2d> getRotationTargetOverride(){
     // Some condition that should decide if we want to override rotation
     if(Limelight.hasGamePieceTarget()) {
         // Return an optional containing the rotation override (this should be a field relative rotation)
