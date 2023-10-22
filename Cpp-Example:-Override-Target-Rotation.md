@@ -12,7 +12,7 @@ SwerveSubsystem::SwerveSubsystem(){
     PPHolonomicDriveController::setRotationTargetOverride([this](){ return getRotationTargetOverride(); });
 }
 
-Optional<Rotation2d>> SwerveSubsystem::getRotationTargetOverride(){
+std::optional<frc::Rotation2d> SwerveSubsystem::getRotationTargetOverride(){
     // Some condition that should decide if we want to override rotation
     if(Limelight::hasGamePieceTarget()) {
         // Return the rotation override (this should be a field relative rotation)
