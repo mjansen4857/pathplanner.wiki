@@ -5,6 +5,8 @@ NOTE: If you supply a method to override the rotation target, it will be called 
 ```c++
 #include <pathplanner/lib/controllers/PPHolonomicDriveController.h>
 
+using namespace pathplanner;
+
 SwerveSubsystem::SwerveSubsystem(){
     // ... other initialization
 
