@@ -1,3 +1,11 @@
+# PathPlannerLib v2024.0.0-beta-3
+* Re-added `fromPathPoints` PathPlannerPath factory for creating paths from a list of pre-smoothed points
+* Fixed robot not moving in pathfinding commands when specifying dynamic obstacles
+* Refactor pathfinding commands to use a generic pathfinder interface, allowing for future pathfinder options and the use of custom pathfinders
+* Pathfinding commands now use `ReplanningConfig` and can support dynamic replanning
+* The "current path" telemetry entry is now compatible with AdvantageScope
+* Added the ability to override the target holonomic rotation while path following via a lambda function.
+
 # PathPlannerLib v2024.0.0-beta-1
 * 2024 Reworks. Check [CD Post](https://www.chiefdelphi.com/t/pathplanner-2024-beta/442364) for more info
 
