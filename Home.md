@@ -23,6 +23,7 @@ PathPlanner is a motion profile generator for FRC robots created by team 3015. P
     * ~~[Example Project](#)~~
     <details><summary><b>Advanced Usage</b></summary>
 
+    * [Override Target Holonomic Rotation](https://github.com/mjansen4857/pathplanner/wiki/Java-Example:-Override-Target-Rotation)
     * [Custom Logging](https://github.com/mjansen4857/pathplanner/wiki/Java-Example:-Custom-Logging)
     * ~~[Using Trajectories for Custom Commands](#)~~
     * ~~[Using a Custom Path Following Command in Autos](#)~~
@@ -40,6 +41,7 @@ PathPlanner is a motion profile generator for FRC robots created by team 3015. P
     * ~~[Example Project](#)~~
     <details><summary><b>Advanced Usage</b></summary>
 
+    * [Override Target Holonomic Rotation](https://github.com/mjansen4857/pathplanner/wiki/Cpp-Example:-Override-Target-Rotation)
     * [Custom Logging](https://github.com/mjansen4857/pathplanner/wiki/Cpp-Example:-Custom-Logging)
     * ~~[Using Trajectories for Custom Commands](#)~~
     * ~~[Using a Custom Path Following Command in Autos](#)~~
