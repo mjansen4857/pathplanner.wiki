@@ -21,6 +21,7 @@
 6. [Automatic Pathfinding](https://github.com/mjansen4857/pathplanner/wiki/Java-Example:-Automatic-Pathfinding)
 <details><summary><b>Advanced Usage</b></summary>
 
+* [Override Target Holonomic Rotation](https://github.com/mjansen4857/pathplanner/wiki/Java-Example:-Override-Target-Rotation)
 * [Custom Logging](https://github.com/mjansen4857/pathplanner/wiki/Java-Example:-Custom-Logging)
 * ~~[Using Trajectories for Custom Commands](#)~~
 * ~~[Using a Custom Path Following Command in Autos](#)~~
