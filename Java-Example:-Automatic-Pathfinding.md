@@ -10,6 +10,19 @@ A few important considerations to note before attempting to use these commands:
 
 The following examples will only show the holonomic command variants. But, the Ramsete and LTV variants are very similar and will have similar config to their normal path following command versions.
 
+# AdvantageKit Compatibility
+### **IMPORTANT:** 
+If using AdvantageKit, you must use a different pathfinder implementation in order for pathfinding to be compatible with log replay. To do so, add [this class](https://gist.github.com/mjansen4857/a8024b55eb427184dbd10ae8923bd57d) to your robot code project, then make the following code change in `Robot.java`:
+
+```Java
+public void robotInit() {
+    // DO THIS FIRST
+    Pathfinding.setPathfinder(new LocalADStarAK());
+
+    // ... remaining robot initialization
+}
+```
+
 # Pathfind to Pose
 ![Pathfind to Pose](https://github.com/mjansen4857/pathplanner/assets/9343077/6c898a69-7f8d-4901-b285-99a74255a91d)
 
