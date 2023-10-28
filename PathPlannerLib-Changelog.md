@@ -1,5 +1,5 @@
 # PathPlannerLib v2024.0.0-beta-4
-* Fixed some fields not being properly reversed
+* Fixed some fields not being properly set when a path is reversed
 * Added builds for linux arm32 and arm64
 * [Java only] added `AutoBuilder.buildAutoChooser` method that will create and populate a sendable chooser with all autos in the project
 * Added a helper method to get the starting differential pose of a path without generating a trajectory
