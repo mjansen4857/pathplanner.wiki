@@ -1,3 +1,11 @@
+# PathPlannerLib v2024.0.0-beta-4
+* Fixed some fields not being properly reversed
+* Added builds for linux arm32 and arm64
+* [Java only] added `AutoBuilder.buildAutoChooser` method that will create and populate a sendable chooser with all autos in the project
+* Added a helper method to get the starting differential pose of a path without generating a trajectory
+* Fixed path replanning for pathfinding paths
+* Pathfinding paths will now be replanned if the new path requires a significant change in heading
+
 # PathPlannerLib v2024.0.0-beta-3
 * Re-added `fromPathPoints` PathPlannerPath factory for creating paths from a list of pre-smoothed points
 * Fixed robot not moving in pathfinding commands when specifying dynamic obstacles
