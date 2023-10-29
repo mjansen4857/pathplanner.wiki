@@ -6,6 +6,22 @@ https://3015rangerrobotics.github.io/pathplannerlib/PathplannerLib.json
 
 Follow the [WPILib Docs](https://docs.wpilib.org/en/stable/docs/software/vscode-overview/3rd-party-libraries.html) to install third party libraries.
 
+## Legacy Versions
+<details><summary><b>2023</b></summary>
+
+```
+https://3015rangerrobotics.github.io/pathplannerlib/PathplannerLib2023.json
+```
+
+</details>
+<details><summary><b>2022</b></summary>
+
+```
+https://3015rangerrobotics.github.io/pathplannerlib/PathplannerLib2022.json
+```
+
+</details>
+
 # Python Teams (Unofficial Support)
 Installation instructions available in the [RobotPy Docs](https://robotpy.readthedocs.io/en/stable/install/pathplannerlib.html)
 
