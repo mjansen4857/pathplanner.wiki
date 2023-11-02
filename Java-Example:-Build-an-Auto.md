@@ -76,3 +76,26 @@ public Command getAutonomousCommand(){
     return new PathPlannerAuto("Example Auto");
 }
 ```
+
+# Build a SendableChooser with all Autos in project
+After configuring the AutoBuilder, you have the option to build a SendableChooser that is automatically populated with every auto in the project.
+
+```Java
+private final SendableChooser<Command> autoChooser;
+
+public RobotContainer() {
+    // ... other init + AutoBuilder configuration
+
+    // Build an auto chooser. This will use Commands.none() as the default option.
+    autoChooser = AutoBuilder.buildAutoChooser();
+
+    // Another option that allows you to specify the default auto by its name
+    // autoChooser = AutoBuilder.buildAutoChooser("My Default Auto");
+
+    SmartDashboard.putData("Auto Chooser", autoChooser);
+}
+
+public Command getAutonomousCommand() {
+    return autoChooser.getSelected();
+}
+```
