@@ -22,7 +22,7 @@ https://3015rangerrobotics.github.io/pathplannerlib/PathplannerLib2022.json
 
 </details>
 
-# Python Teams (Unofficial Support)
+# Python Teams (Outdated, Official Library WIP)
 Installation instructions available in the [RobotPy Docs](https://robotpy.readthedocs.io/en/stable/install/pathplannerlib.html)
 
 ## Usage
