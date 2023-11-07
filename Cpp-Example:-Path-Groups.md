@@ -11,5 +11,5 @@ using namespace pathplanner;
 auto pathGroup = PathPlannerAuto::getPathGroupFromAutoFile("Example Auto");
 
 // You can also get the starting pose from the auto. Only call this if the auto actually has a starting pose.
-frc::Pose2d startingPose = PathPlannerAuto::getStaringPoseFromAutoFile("Example Auto");
+frc::Pose2d startingPose = PathPlannerAuto::getStartingPoseFromAutoFile("Example Auto");
 ```
