@@ -7,5 +7,5 @@ Getting a path group will only retrieve the paths added to that auto. Any other 
 List<PathPlannerPath> pathGroup = PathPlannerAuto.getPathGroupFromAutoFile("Example Auto");
 
 // You can also get the starting pose from the auto. Only call this if the auto actually has a starting pose.
-Pose2d startingPose = PathPlannerAuto.getStaringPoseFromAutoFile("Example Auto");
+Pose2d startingPose = PathPlannerAuto.getStartingPoseFromAutoFile("Example Auto");
 ```
