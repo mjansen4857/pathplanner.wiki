@@ -1,3 +1,9 @@
+# PathPlannerLib v2024.0.0-beta-5
+* [C++] Fix an error with loading auto file w/ null starting pose
+* Added a PathPlannerPath method to get a starting holonomic pose using the preview starting rotation from the GUI
+* [Java] Added `AutoBuilder.getAllAutoNames()` method to get a list of all autos in the project
+* Fix improper calculations in `PathPlannerPath.bezierFromPoses`
+
 # PathPlannerLib v2024.0.0-beta-4
 * Fixed some fields not being properly set when a path is reversed
 * Added builds for linux arm32 and arm64
