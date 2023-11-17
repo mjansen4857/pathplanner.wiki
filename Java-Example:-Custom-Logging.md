@@ -1,4 +1,4 @@
-PathPlannerLib provides the ability to set custom logging callbacks that will be called when the build in path following commands are running. You can set these callbacks through the `PathPlannerLogging` class.
+PathPlannerLib provides the ability to set custom logging callbacks that will be called when the built in path following commands are running. You can set these callbacks through the `PathPlannerLogging` class.
 
 ```Java
 // Logging callback for current robot pose
