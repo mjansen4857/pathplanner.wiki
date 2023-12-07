@@ -106,3 +106,5 @@ Each auto has an optional starting pose associated with it, which will be used t
 <img width="400" align="right" alt="image" src="https://github.com/mjansen4857/pathplanner/assets/9343077/daf8d9c2-699e-4854-a869-26a2dfa4e624">
 
 The command group tree is used to define the entire autonomous routine within a sequential command group. This command tree works the same as the command tree for event markers. Commands can be added, removed, or reordered. The same rules that apply to command groups when creating them programmatically still apply here.
+
+NOTE: You must hit enter after typing in new names to the named commands dropdown for the new name to be saved.
