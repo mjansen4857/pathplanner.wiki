@@ -11,6 +11,7 @@
 - [Installation](https://github.com/mjansen4857/pathplanner/wiki/PathPlannerLib:-Installing)
 - [Java API Docs](https://mjansen4857.com/pathplanner/docs/java/)
 - [C++ API Docs](https://mjansen4857.com/pathplanner/docs/cpp/)
+- [Python API Docs](https://mjansen4857.com/pathplanner/docs/python/)
 
 # Java Examples
 1. [Register Named Commands](https://github.com/mjansen4857/pathplanner/wiki/Java-Example:-Register-Named-Commands)
