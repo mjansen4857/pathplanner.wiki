@@ -53,7 +53,7 @@ from wpimath.units import degreesToRadians
 # Load the path we want to pathfind to and follow
 path = PathPlannerPath.fromPathFile('Example Human Player Pickup');
 
-$ Create the constraints to use while pathfinding. The constraints defined in the path will only be used for the path.
+# Create the constraints to use while pathfinding. The constraints defined in the path will only be used for the path.
 constraints = PathConstraints(
     3.0, 4.0, 
     degreesToRadians(540), degreesToRadians(720)
