@@ -49,3 +49,22 @@
 </details>
 
 #### [Example Project](#) (Work In Progress)
+
+# Python Examples
+1. [Register Named Commands](https://github.com/mjansen4857/pathplanner/wiki/Python-Example:-Register-Named-Commands)
+2. [Build an Auto](https://github.com/mjansen4857/pathplanner/wiki/Python-Example:-Build-an-Auto)
+3. [Follow a Single Path](https://github.com/mjansen4857/pathplanner/wiki/Python-Example:-Follow-a-Single-Path)
+4. [Create a Path On-the-fly](https://github.com/mjansen4857/pathplanner/wiki/Python-Example:-Create-a-Path-On‐the‐fly)
+5. [Path Groups](https://github.com/mjansen4857/pathplanner/wiki/Python-Example:-Path-Groups)
+6. [Automatic Pathfinding](https://github.com/mjansen4857/pathplanner/wiki/Python-Example:-Automatic-Pathfinding)
+<details><summary><b>Advanced Usage</b></summary>
+
+* [Override Holonomic Target Rotation](https://github.com/mjansen4857/pathplanner/wiki/Python-Example:-Override-Target-Rotation)
+* [Custom Logging](https://github.com/mjansen4857/pathplanner/wiki/Python-Example:-Custom-Logging)
+* ~~[Using Trajectories for Custom Commands](#)~~
+* ~~[Using a Custom Path Following Command in Autos](#)~~
+* ~~[Dynamic Obstacle Avoidance](#)~~
+
+</details>
+
+#### [Example Project](#) (Work In Progress)
