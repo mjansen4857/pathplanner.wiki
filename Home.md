@@ -47,5 +47,22 @@ PathPlanner is a motion profile generator for FRC robots created by team 3015. P
 
     </details>
 
+- Python Examples
+    * [Register Named Commands](https://github.com/mjansen4857/pathplanner/wiki/Python-Example:-Register-Named-Commands)
+    * [Build an Auto](https://github.com/mjansen4857/pathplanner/wiki/Python-Example:-Build-an-Auto)
+    * [Follow a Single Path](https://github.com/mjansen4857/pathplanner/wiki/Python-Example:-Follow-a-Single-Path)
+    * [Create a Path On-the-fly](https://github.com/mjansen4857/pathplanner/wiki/Python-Example:-Create-a-Path-On‐the‐fly)
+    * [Path Groups](https://github.com/mjansen4857/pathplanner/wiki/Python-Example:-Path-Groups)
+    * [Automatic Pathfinding](https://github.com/mjansen4857/pathplanner/wiki/Python-Example:-Automatic-Pathfinding)
+    * ~~[Example Project](#)~~
+    <details><summary><b>Advanced Usage</b></summary>
+
+    * [Override Target Holonomic Rotation](https://github.com/mjansen4857/pathplanner/wiki/Python-Example:-Override-Target-Rotation)
+    * [Custom Logging](https://github.com/mjansen4857/pathplanner/wiki/Python-Example:-Custom-Logging)
+    * ~~[Using Trajectories for Custom Commands](#)~~
+    * ~~[Using a Custom Path Following Command in Autos](#)~~
+
+    </details>
+
 - [2023 Java Usage](https://github.com/mjansen4857/pathplanner/wiki/PathPlannerLib:-Java-Usage)
 - [2023 C++ Usage](https://github.com/mjansen4857/pathplanner/wiki/PathPlannerLib:-Cpp-Usage)
