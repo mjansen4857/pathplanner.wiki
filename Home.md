@@ -27,7 +27,6 @@ PathPlanner is a motion profile generator for FRC robots created by team 3015. P
     * [Custom Logging](https://github.com/mjansen4857/pathplanner/wiki/Java-Example:-Custom-Logging)
     * ~~[Using Trajectories for Custom Commands](#)~~
     * ~~[Using a Custom Path Following Command in Autos](#)~~
-    * ~~[Dynamic Obstacle Avoidance](#)~~
 
     </details>
 
@@ -45,7 +44,6 @@ PathPlanner is a motion profile generator for FRC robots created by team 3015. P
     * [Custom Logging](https://github.com/mjansen4857/pathplanner/wiki/Cpp-Example:-Custom-Logging)
     * ~~[Using Trajectories for Custom Commands](#)~~
     * ~~[Using a Custom Path Following Command in Autos](#)~~
-    * ~~[Dynamic Obstacle Avoidance](#)~~
 
     </details>
 
