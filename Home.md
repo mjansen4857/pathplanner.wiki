@@ -20,7 +20,7 @@ PathPlanner is a motion profile generator for FRC robots created by team 3015. P
     * [Create a Path On-the-fly](https://github.com/mjansen4857/pathplanner/wiki/Java-Example:-Create-a-Path-On‐the‐fly)
     * [Path Groups](https://github.com/mjansen4857/pathplanner/wiki/Java-Example:-Path-Groups)
     * [Automatic Pathfinding](https://github.com/mjansen4857/pathplanner/wiki/Java-Example:-Automatic-Pathfinding)
-    * ~~[Example Project](#)~~
+    * [Example Project](https://github.com/mjansen4857/pathplanner/tree/main/examples/java)
     <details><summary><b>Advanced Usage</b></summary>
 
     * [Override Target Holonomic Rotation](https://github.com/mjansen4857/pathplanner/wiki/Java-Example:-Override-Target-Rotation)
@@ -37,7 +37,7 @@ PathPlanner is a motion profile generator for FRC robots created by team 3015. P
     * [Create a Path On-the-fly](https://github.com/mjansen4857/pathplanner/wiki/Cpp-Example:-Create-a-Path-On‐the‐fly)
     * [Path Groups](https://github.com/mjansen4857/pathplanner/wiki/Cpp-Example:-Path-Groups)
     * [Automatic Pathfinding](https://github.com/mjansen4857/pathplanner/wiki/Cpp-Example:-Automatic-Pathfinding)
-    * ~~[Example Project](#)~~
+    * [Example Project](https://github.com/mjansen4857/pathplanner/tree/main/examples/cpp)
     <details><summary><b>Advanced Usage</b></summary>
 
     * [Override Target Holonomic Rotation](https://github.com/mjansen4857/pathplanner/wiki/Cpp-Example:-Override-Target-Rotation)
