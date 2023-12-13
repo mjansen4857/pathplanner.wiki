@@ -29,7 +29,7 @@
 
 </details>
 
-#### [Example Project](#) (Work In Progress)
+#### [Example Project](https://github.com/mjansen4857/pathplanner/tree/main/examples/java)
 
 # C++ Examples
 1. [Register Named Commands](https://github.com/mjansen4857/pathplanner/wiki/Cpp-Example:-Register-Named-Commands)
@@ -47,7 +47,7 @@
 
 </details>
 
-#### [Example Project](#) (Work In Progress)
+#### [Example Project](https://github.com/mjansen4857/pathplanner/tree/main/examples/cpp)
 
 # Python Examples
 1. [Register Named Commands](https://github.com/mjansen4857/pathplanner/wiki/Python-Example:-Register-Named-Commands)
