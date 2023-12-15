@@ -24,6 +24,5 @@ https://3015rangerrobotics.github.io/pathplannerlib/PathplannerLib2022.json
 
 # Python Teams
 ```
-pip install robotpy-pathplannerlib
+pip install robotpy-pathplannerlib==2024.0.0b6
 ```
-2024 version not yet released
