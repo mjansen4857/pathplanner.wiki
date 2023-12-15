@@ -1,3 +1,15 @@
+# PathPlannerLib v2024.0.0-beta-6
+* [C++] JSON parsing should no longer fail
+* Significantly improved pathfinding performance on RIO
+* Added RemoteADStar pathfinder implementation for [running pathfinding on a coprocessor](https://github.com/mjansen4857/pplib_coprocessor)
+* Added support for the GUI's "Rotate Fast" option
+* Fixed various issues with pathfinding commands
+* Active path logging callback will now be called with an empty list when a path following or pathfinding command ends
+* Official Python support (will be released with next robotpy beta)
+* Added the ability to load Choreo trajectories as a PathPlannerPath. This allows Choreo trajectories to be followed with PPLib commands and used in autos
+* Fixed issue where paths could be replanned unnecessarily when the robot has a non-zero starting velocity
+* Added Java and C++ [example projects](https://github.com/mjansen4857/pathplanner/tree/main/examples)
+
 # PathPlannerLib v2024.0.0-beta-5
 * [C++] Fix an error with loading auto file w/ null starting pose
 * Added a PathPlannerPath method to get a starting holonomic pose using the preview starting rotation from the GUI
