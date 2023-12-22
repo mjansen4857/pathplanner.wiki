@@ -26,3 +26,6 @@ https://3015rangerrobotics.github.io/pathplannerlib/PathplannerLib2022.json
 ```
 pip install robotpy-pathplannerlib==2024.0.0b6.post2
 ```
+
+# LabVIEW Teams (Unofficial)
+https://github.com/jsimpso81/PathPlannerLabVIEW
