@@ -1,3 +1,9 @@
+PathPlannerLib v2024.1.1
+- Fixed replanning not being triggered properly
+- Setting dynamic pathfinding obstacles will now only cause the path to be recalculated if they interfere with the current path
+- [C++ Only] Fixed a typo in `fromChoreoTrajectory`
+- Added a boolean supplier parameter to path following commands and auto builder configuration. The return value of this method will determine if paths get flipped to the other side of the field. See the docs for examples of this
+
 # PathPlannerLib v2024.0.0-beta-6
 * [C++] JSON parsing should no longer fail
 * Significantly improved pathfinding performance on RIO
