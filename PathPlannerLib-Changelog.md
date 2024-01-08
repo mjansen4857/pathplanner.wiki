@@ -1,4 +1,4 @@
-PathPlannerLib v2024.1.1
+# PathPlannerLib v2024.1.1
 - Fixed replanning not being triggered properly
 - Setting dynamic pathfinding obstacles will now only cause the path to be recalculated if they interfere with the current path
 - [C++ Only] Fixed a typo in `fromChoreoTrajectory`
