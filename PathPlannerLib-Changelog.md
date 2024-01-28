@@ -1,3 +1,22 @@
+# PathPlannerLib v2024.1.6
+- Fixed path flipping issues for running a pathfinding command to another path
+- Will now report a driver station warning if a named command has not been registered before being added to an event marker/auto
+
+# PathPlannerLib v2024.1.5
+- Will now throw an exception if a path file is not found instead of returning null
+- Fixed a bug that would cause the `PathPlannerAuto.getPathGroupFromAutoFile` method to fail on Choreo autos
+- Will now report a driver station error instead of throwing an exception if AutoBuilder is configured multiple times
+- [C++] Fix an issue where the PPHolonomicDriveController could default to being disabled
+
+# PathPlannerLib v2024.1.4
+- Fixed bug with incorrectly flipping rotations for Choreo paths
+
+# PathPlannerLib v2024.1.2
+- [C++] Fixed issue with path flipping
+- Prevent possible pathfinding command crash
+- [C++] Fixed rotation target interpolation for targets with "rotate as fast as possible" set to false
+- [Python] Fixed cyclical import
+
 # PathPlannerLib v2024.1.1
 - Fixed replanning not being triggered properly
 - Setting dynamic pathfinding obstacles will now only cause the path to be recalculated if they interfere with the current path
