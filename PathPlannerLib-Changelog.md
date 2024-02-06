@@ -1,3 +1,9 @@
+# PathPlannerLib v2024.2.1
+- Converted event markers to be time based instead of position based, to avoid issues with paths that double back on themselves
+- Added `getPathPoses` method to `PathPlannerPath` that will return a list of poses that can be used to display the path on a field 2d widget
+- Added support for Choreo's upcoming event marker feature
+- `PathPlannerTrajectory` constructor can now be used with Choreo paths without crashing
+
 # PathPlannerLib v2024.1.6
 - Fixed path flipping issues for running a pathfinding command to another path
 - Will now report a driver station warning if a named command has not been registered before being added to an event marker/auto
