@@ -1,3 +1,6 @@
+# PathPlannerLib v2024.2.2
+- Added `pathfindToPoseFlipped` method to `AutoBuilder` that will either pathfind to the given pose, or pathfind to the given pose flipped to the other side of the field depending on the value of the path flipping supplier.
+
 # PathPlannerLib v2024.2.1
 - Converted event markers to be time based instead of position based, to avoid issues with paths that double back on themselves
 - Added `getPathPoses` method to `PathPlannerPath` that will return a list of poses that can be used to display the path on a field 2d widget
