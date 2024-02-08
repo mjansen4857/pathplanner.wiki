@@ -1,3 +1,7 @@
+# PathPlannerLib v2024.2.3
+- [Java] Fixed issue where "rotate fast" would be false for pathfinding to path commands
+- [Java] Include name of auto in error message if an auto fails to build
+
 # PathPlannerLib v2024.2.2
 - Added `pathfindToPoseFlipped` method to `AutoBuilder` that will either pathfind to the given pose, or pathfind to the given pose flipped to the other side of the field depending on the value of the path flipping supplier.
 
