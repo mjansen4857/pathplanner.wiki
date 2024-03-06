@@ -1,3 +1,6 @@
+# PathPlannerLib v2024.2.5
+- Fixed issue where Choreo event markers would not be copied over when flipping to the red alliance
+
 # PathPlannerLib v2024.2.3
 - [Java] Fixed issue where "rotate fast" would be false for pathfinding to path commands
 - [Java] Include name of auto in error message if an auto fails to build
