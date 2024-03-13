@@ -1,3 +1,6 @@
+# PathPlannerLib v2024.2.6
+* Reduced the effect of the robot's "stopping distance" when replanning paths
+
 # PathPlannerLib v2024.2.5
 - Fixed issue where Choreo event markers would not be copied over when flipping to the red alliance
 
