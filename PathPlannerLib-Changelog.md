@@ -1,4 +1,4 @@
-# PathPlannerLib v2024.2.7
+# PathPlannerLib v2024.2.8
 * [C++] Fix improper Choreo event marker parsing
 
 # PathPlannerLib v2024.2.7
