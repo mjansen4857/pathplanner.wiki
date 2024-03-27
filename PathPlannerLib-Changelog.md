@@ -1,4 +1,7 @@
 # PathPlannerLib v2024.2.7
+* [C++] Fix improper Choreo event marker parsing
+
+# PathPlannerLib v2024.2.7
 * [Python] Added `buildAutoChooser` implementation
 * Added AutoBuilder `configureCustom` override that accepts a boolean supplier for automatically flipping the starting pose
 * [Java] Added methods to create commands to warm up path following and pathfinding commands to avoid delays when running them for the first time 
